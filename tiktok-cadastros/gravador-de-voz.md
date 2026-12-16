@@ -49,6 +49,6 @@ Modelo: Portátil e compacto
 Aplicação: Aulas, reuniões, entrevistas e palestras
 
 Conteúdo da embalagem:
-1 Mini Gravador de Voz Digital 8GB
+1 Mini Gravador de Voz Digital 8GB, 1 fone de ouvido, 1 cabo USB e 1 manual
 Mais praticidade para registrar e consultar informações importantes!
 ```
