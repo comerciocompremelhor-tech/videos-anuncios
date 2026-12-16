@@ -19,11 +19,13 @@ Cada arquivo traz o que foi preenchido no Seller Central para o produto: tipo, c
 - [Meia palmilha com almofada de silicone (arco do pé)](meia-palmilha.md)
 - [Kit aplicador de lentes de contato (ventosa, pinça e estojo)](aplicador-lentes.md)
 - [Canguru ergonômico com assento hipseat (rascunho)](canguru-hipseat.md)
+- [Par de luvas anticorte (rascunho)](luva-anticorte.md)
 
 ## Fora da Amazon (pedido do Rafael, 16/12/2026)
 - Seringa injetora de tempero: excluída de todas as plataformas, não criar.
 - Trava de geladeira (kit 2 e a com cadeado): excluída de todas as plataformas, não criar.
 - Clip nasal magnético: Rafael pediu apagar de todas as plataformas, não criar.
+- Desentupidor de ralo flexível: não existe no estoque (Rafael 16/12 14:42); excluir de todas as plataformas. A Amazon não tinha anúncio; não criar.
 
 ## Não criados por já estarem na Amazon
 - Tala "3 dedos", Shopee 58271841688: é a mesma tala do TALA-MINDINHO (Rafael 16/12: serve do mindinho ao dedo médio, passando pelo anelar). Sem anúncio novo; fotos da Shopee adicionadas ao TALA-MINDINHO. O texto da Shopee fala em "indicador, médio e anelar" e não bate.
