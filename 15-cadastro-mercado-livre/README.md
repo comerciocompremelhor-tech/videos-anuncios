@@ -35,6 +35,38 @@ Pendente: tamanhos M, G e GG (256 cada, SKU 18598315447-M/G/GG-Branco) e os outr
 
 Dados do raspador de calos (para o novo anúncio): Palaziun, aço inox com 10 lâminas, R$ 63,93, embalagem 20x10x4 cm, 0,15 kg (Shopee 58271850383), 7 fotos do ML #7282711802637520.
 
+## 1c. Adesivo nasal Respire Bem: refeito com preço por quantidade (16/12)
+
+Pedido do Rafael (16/12 13:53 e 14:07): excluir anúncios com variações de quantidade a preço igual; 14:12: "vamos corrigir o anúncio então e republicar no ML e claro, corrigir nas outras plataformas".
+
+- Antigo #2803016905917394 (todas as quantidades a R$ 86,24): EXCLUÍDO. 12 variações saíram às 14:12 UTC; 3 que deram erro saíram em ~15:00 UTC.
+- Novo: família #8906440480182866 (página do produto MLBU6390660484), categoria Saúde > Cuidado da Saúde > Tratamentos Respiratórios > Tiras Nasais, fora do catálogo.
+- No ML, a categoria Tiras Nasais não aceita variação de quantidade. Cada quantidade é um anúncio com Formato de venda "Pack" (campo "Quantidade de tiras"). O ML junta os 5 anúncios numa família só.
+
+| Pack | Anúncio | Preço | SKU |
+|---|---|---|---|
+| 10 un. | MLB5717042007 | R$ 32,27 | FitaNasal-10pcs |
+| 20 un. | MLB5717047787 | R$ 53,23 | FitaNasal-20pcs |
+| 30 un. | MLB5717107257 | R$ 54,33 | FitaNasal-30pcs |
+| 40 un. | MLB5717109981 | R$ 72,24 | FitaNasal-40pcs |
+| 50 un. | MLB8171571012 | R$ 86,24 | FitaNasal-50pcs |
+
+Dados do cadastro (iguais nos 5 anúncios):
+- Título "Adesivo Nasal Anti Ronco Respire Bem Adulto Congestão Rinite" (sem Apneia).
+- Marca Palaziun, modelo "Respire Bem", novo, sem código universal.
+- Adesivo de 1,9 x 6,6 cm, hipoalergênico: Não. ANVISA em branco: o número não foi informado.
+- Embalagem 12 x 7 x 2 cm, 0,03 kg, sem embalagem extra.
+- Estoque 47.725 em cada.
+- Anúncio Clássico, frete grátis, garantia de fábrica de 30 dias.
+- Descrição aprovada: a mesma do TikTok, arquivo tiktok/09-adesivo-nasal.txt.
+- 6 fotos: a capa antiga do ML e as fotos 2, 3, 4, 6 e 8 da Shopee 58271852536.
+- Fotos que ficaram de fora:
+  - "Sem medicamentos e sem efeitos colaterais": promessa de saúde.
+  - Rosto parecido com jogador famoso.
+  - "20PCS" e "Kit acompanha 20 peças": não servem para as outras quantidades.
+
+Shopee (58271852536, 58271843479, 58271841528) e TikTok (1738219125921973688, 1738219079713129912, 1738121218404943288) já tinham um preço por quantidade, de 10 a 50 un., de R$ 32,27 a R$ 86,24.
+
 ## 2. Exclusões pedidas pelo Rafael em 16/12
 
 | Produto | ML | Outras plataformas |
