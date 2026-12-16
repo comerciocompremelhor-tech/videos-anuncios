@@ -63,39 +63,6 @@ https://down-br.img.susercontent.com/file/sg-11134201-8259e-muwjceczg3cyb2</p></
 
 Links de todas as fotos: 1) https://down-br.img.susercontent.com/file/sg-11134201-8259e-muwjceczg3cyb2 2) https://down-br.img.susercontent.com/file/sg-11134201-8258f-muwjcegn7n5wc8 3) https://down-br.img.susercontent.com/file/sg-11134201-825al-muwjceryaghs96 4) https://down-br.img.susercontent.com/file/sg-11134201-82586-muwjceemvcp0ea 5) https://down-br.img.susercontent.com/file/sg-11134201-8259a-muwjceg94k5hb6 6) https://down-br.img.susercontent.com/file/sg-11134201-8259e-muwjcg11m3ghdc 7) https://down-br.img.susercontent.com/file/sg-11134201-825b1-muwjce4vfl6x90 8) https://down-br.img.susercontent.com/file/sg-11134201-8258l-muwjced3z18n7c 9) https://down-br.img.susercontent.com/file/sg-11134201-8258t-muwjceqe55adf0
 
-### SH3. 2 Trava Tranca Cadeado P/ Geladeira Armário Guarda Roupa Kit Cor Branco - SEGURANÇA ANTES DE ACONTECER O PIOR
-
-**Anúncio 22599384096 – SKU MLB35938057 – 5 fotos**
-
-<table>
-<colgroup>
-<col style="width: 20%" />
-<col style="width: 20%" />
-<col style="width: 20%" />
-<col style="width: 20%" />
-<col style="width: 20%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th><p><img src="../fotos/image1420.jpg" style="width:1.1811in;height:1.1811in" /></p>
-<p>Capa (foto 1)<br />
-https://down-br.img.susercontent.com/file/sg-11134201-8262c-ml6wd6fb400f9e</p></th>
-<th><p><img src="../fotos/image1420.jpg" style="width:1.1811in;height:1.1811in" /></p>
-<p>Branco<br />
-https://down-br.img.susercontent.com/file/sg-11134201-8260j-ml6wd85idnv11a</p></th>
-<th><p><img src="../fotos/image1421.jpg" style="width:1.1811in;height:1.1811in" /></p>
-<p>Preto/Branco<br />
-https://down-br.img.susercontent.com/file/sg-11134201-8260i-ml6wd82zwah9b2</p></th>
-<th></th>
-<th></th>
-</tr>
-</thead>
-<tbody>
-</tbody>
-</table>
-
-Links de todas as fotos: 1) https://down-br.img.susercontent.com/file/sg-11134201-8262c-ml6wd6fb400f9e 2) https://down-br.img.susercontent.com/file/sg-11134201-825zk-ml6wd6sgpursd4 3) https://down-br.img.susercontent.com/file/sg-11134201-8260j-ml6wd6ty0ky550 4) https://down-br.img.susercontent.com/file/sg-11134201-8260r-ml6wd7aykg007d 5) https://down-br.img.susercontent.com/file/sg-11134201-8260y-ml6wd6b1572l97
-
 ### SH4. 20 Óculos Canudo para Festa de Aniverário Festa Lembrancinha
 
 **Anúncio 58221819677 – SKU 23394329905 – 7 fotos**
@@ -1535,37 +1502,6 @@ https://down-br.img.susercontent.com/file/sg-11134201-8259t-muwjqapoxfd53f</p></
 </table>
 
 Links de todas as fotos: 1) https://down-br.img.susercontent.com/file/sg-11134201-8259t-muwjqapoxfd53f 2) https://down-br.img.susercontent.com/file/sg-11134201-825as-muwjqav6d0xvbf 3) https://down-br.img.susercontent.com/file/sg-11134201-8258x-muwjqay1kbgn1e 4) https://down-br.img.susercontent.com/file/sg-11134201-8258z-muwjqb2hkw064c 5) https://down-br.img.susercontent.com/file/sg-11134201-82583-muwjqbix962o98 6) https://down-br.img.susercontent.com/file/sg-11134201-825b8-muwjqb1n6m0wf0 7) https://down-br.img.susercontent.com/file/sg-11134201-82594-muwjqauzkm4pf0 8) https://down-br.img.susercontent.com/file/sg-11134201-825ak-muwjqbpxmkuh9f 9) https://down-br.img.susercontent.com/file/sg-11134201-8258r-muwjqawqwdtt50
-
-### SH52. Binoculo Profissional Emborrachado 20x50 Longo Alcance 10KM Modelo 2052 Frete Imediato
-
-**Anúncio 58217785417 – SKU SPO0417 – 9 fotos**
-
-<table>
-<colgroup>
-<col style="width: 20%" />
-<col style="width: 20%" />
-<col style="width: 20%" />
-<col style="width: 20%" />
-<col style="width: 20%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th><p><img src="../fotos/image1466.jpg" style="width:1.1811in;height:1.1811in" /></p>
-<p>Capa (foto 1)<br />
-https://down-br.img.susercontent.com/file/sg-11134201-82590-msw3e72lx5op2d</p></th>
-<th></th>
-<th></th>
-<th></th>
-<th></th>
-</tr>
-</thead>
-<tbody>
-</tbody>
-</table>
-
-Variações sem foto própria: Unico
-
-Links de todas as fotos: 1) https://down-br.img.susercontent.com/file/sg-11134201-82590-msw3e72lx5op2d 2) https://down-br.img.susercontent.com/file/sg-11134201-825ap-msw3e80inh1g8c 3) https://down-br.img.susercontent.com/file/sg-11134201-8258h-msw3e7we13wg79 4) https://down-br.img.susercontent.com/file/sg-11134201-8259w-msw3e790aaki29 5) https://down-br.img.susercontent.com/file/sg-11134201-825b8-msw3e7da91xdc6 6) https://down-br.img.susercontent.com/file/sg-11134201-8259n-msw3e7a8t0juaa 7) https://down-br.img.susercontent.com/file/sg-11134201-82594-msw3e7a8apl546 8) https://down-br.img.susercontent.com/file/sg-11134201-82596-msw3e87ye8e884 9) https://down-br.img.susercontent.com/file/sg-11134201-8258s-msw3e7ldhibq9d
 
 ### SH53. Bolsa Canguru 3 em 1 Ergonomica Bebe Posicoes Conforto Sling Passeios
 
@@ -3191,35 +3127,6 @@ https://down-br.img.susercontent.com/file/sg-11134201-8258a-mw1nf9ja7car96</p></
 </table>
 
 Links de todas as fotos: 1) https://down-br.img.susercontent.com/file/sg-11134201-8259o-msw3ibu8houee3 2) https://down-br.img.susercontent.com/file/sg-11134201-82585-mw1nf8ivt5hf90 3) https://down-br.img.susercontent.com/file/sg-11134201-825ar-mw1nf7xj59u290 4) https://down-br.img.susercontent.com/file/sg-11134201-8258p-mw1nf89sbt3e68 5) https://down-br.img.susercontent.com/file/sg-11134201-8258m-mw1nf888exae35 6) https://down-br.img.susercontent.com/file/sg-11134201-825a1-mw1nf855zq4m02 7) https://down-br.img.susercontent.com/file/sg-11134201-8258f-mw1nf85n5s0ff2 8) https://down-br.img.susercontent.com/file/sg-11134201-825ao-mw1nf7xgdhxt4f 9) https://down-br.img.susercontent.com/file/sg-11134201-82581-mw1nf8frsd1ce0
-
-### SH103. Fechador De Porta Mola Aérea Fechador Automático Fácil Instalação Mola Tensão
-
-**Anúncio 58216329685 – 9 fotos**
-
-<table>
-<colgroup>
-<col style="width: 20%" />
-<col style="width: 20%" />
-<col style="width: 20%" />
-<col style="width: 20%" />
-<col style="width: 20%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th><p><img src="../fotos/image1553.jpg" style="width:1.1811in;height:1.1811in" /></p>
-<p>Capa (foto 1)<br />
-https://down-br.img.susercontent.com/file/sg-11134201-8257x-mrz5ehpimm8642</p></th>
-<th></th>
-<th></th>
-<th></th>
-<th></th>
-</tr>
-</thead>
-<tbody>
-</tbody>
-</table>
-
-Links de todas as fotos: 1) https://down-br.img.susercontent.com/file/sg-11134201-8257x-mrz5ehpimm8642 2) https://down-br.img.susercontent.com/file/sg-11134201-825b1-mrz5eh3o4umg58 3) https://down-br.img.susercontent.com/file/sg-11134201-825ae-mrz5eidsybrb9f 4) https://down-br.img.susercontent.com/file/sg-11134201-825al-mrz5egwk4t1i57 5) https://down-br.img.susercontent.com/file/sg-11134201-82590-mrz5eh456n7r6b 6) https://down-br.img.susercontent.com/file/sg-11134201-825av-mrz5egwgz2mcbc 7) https://down-br.img.susercontent.com/file/sg-11134201-825b4-mrz5eh77swsn3a 8) https://down-br.img.susercontent.com/file/sg-11134201-8257w-mrz5ehi512is20 9) https://down-br.img.susercontent.com/file/sg-11134201-8258z-mrz5eh0ex8n933
 
 ### SH104. Fechadura Portátil Segurança Hotel Viagem Aço Inox Reforçada Pousada
 
@@ -5227,35 +5134,6 @@ https://down-br.img.susercontent.com/file/sg-11134201-82582-muwk3a9anbic3b</p></
 </table>
 
 Links de todas as fotos: 1) https://down-br.img.susercontent.com/file/sg-11134201-825b1-muwk39ca6m85e3 2) https://down-br.img.susercontent.com/file/sg-11134201-825b2-muwk39kooz6298 3) https://down-br.img.susercontent.com/file/sg-11134201-8259u-muwk39becetj57 4) https://down-br.img.susercontent.com/file/sg-11134201-8258v-muwk39bk5r0kb4 5) https://down-br.img.susercontent.com/file/sg-11134201-8258u-muwk39bpp7nn3a 6) https://down-br.img.susercontent.com/file/sg-11134201-8258b-muwk39816z2df4 7) https://down-br.img.susercontent.com/file/sg-11134201-82591-muwk39mn77cxec 8) https://down-br.img.susercontent.com/file/sg-11134201-82593-muwk3938giyu4a
-
-### SH169. Mola Aérea Automático Fechador Para Portas Externas E Internas Aguenta Até /65KG
-
-**Anúncio 58271846254 – SKU fechador de portas abençoado – 9 fotos**
-
-<table>
-<colgroup>
-<col style="width: 20%" />
-<col style="width: 20%" />
-<col style="width: 20%" />
-<col style="width: 20%" />
-<col style="width: 20%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th><p><img src="../fotos/image1623.jpg" style="width:1.1811in;height:1.1811in" /></p>
-<p>Capa (foto 1)<br />
-https://down-br.img.susercontent.com/file/sg-11134201-8259f-muwjg94niu4jde</p></th>
-<th></th>
-<th></th>
-<th></th>
-<th></th>
-</tr>
-</thead>
-<tbody>
-</tbody>
-</table>
-
-Links de todas as fotos: 1) https://down-br.img.susercontent.com/file/sg-11134201-8259f-muwjg94niu4jde 2) https://down-br.img.susercontent.com/file/sg-11134201-82596-muwjgatfk7wi1b 3) https://down-br.img.susercontent.com/file/sg-11134201-8258q-muwjg95oo4ck44 4) https://down-br.img.susercontent.com/file/sg-11134201-82592-muwjg9zauk91b5 5) https://down-br.img.susercontent.com/file/sg-11134201-825ba-muwjg9wu4b9id6 6) https://down-br.img.susercontent.com/file/sg-11134201-825at-muwjg9g0scud86 7) https://down-br.img.susercontent.com/file/sg-11134201-825a4-muwjgapcta1051 8) https://down-br.img.susercontent.com/file/sg-11134201-82589-muwjg94ag9vubf 9) https://down-br.img.susercontent.com/file/sg-11134201-825b8-muwjg9bcb0n486
 
 ### SH170. Navalhete Aço Inox Profissional Barbeiro Cabo Madeira Dobrável Design Precisão Barba Contornos
 
