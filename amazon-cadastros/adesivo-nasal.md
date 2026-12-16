@@ -12,9 +12,9 @@
 | Variações | tema "Quantidade de itens": 10, 20, 30, 40, 50; parent ADESIVO-NASAL |
 | SKU / preço / estoque | ADESIVO-NASAL-10 R$ 32,27; -20 R$ 53,23; -30 R$ 54,33; -40 R$ 72,24; -50 R$ 86,24; 256 cada, FBM, Novo, preço sugerido igual |
 | Detalhes | fabricante Genérico; cor Bege; não sensível ao calor; não expira; contagem Unidade (10 no parent); fonte de energia Não aplicável |
-| Fotos | 2 (todas as variações): principal = recorte só da tira bege; 2 = tiras com as medidas 66 x 19 mm |
+| Fotos | 9 (todas as variações; trocadas 16/12 ~12:15 UTC a pedido do Rafael: "crie a quantidade de imagens que a plataforma permitir, mostrando detalhes e benefícios"): 1 recorte só da tira bege; 2 tiras com medidas 66 x 19 mm; 3 "Abre as narinas por fora" (tira no pódio + 3 benefícios); 4 "Sem remédio" (hastes flexíveis, nada entra na narina); 5 "Escolha a quantidade" 10-50 + 1 por noite; 6 "Como usar" 5 passos; 7 "Durma melhor" (noite); 8 "Quando usar" (nariz entupido, congestão/rinite, ronco pelo nariz + "não é remédio"); 9 "Dicas e cuidados" (pele sensível). Montadas em canvas a partir das fotos reais da Shopee 58271841528 (8259x, 825al, 82595), sem a marca; textos só do texto aprovado. Prévia: /mnt/project-files/amazon/fotos-adesivo-nasal/previa-9-fotos.jpg |
 | Segurança e conformidade | origem China; sem baterias; perigosos Não aplicável; sem líquido; idade Não |
-| Pendência | só 2 fotos; dá para pôr mais fotos se houver versões sem a marca (como foi feito com a fita para boca) |
+| Pendência | nenhuma (fotos completas) |
 
 ## Texto publicado
 

@@ -21,4 +21,8 @@ Cada arquivo traz o que foi preenchido no Seller Central para o produto: tipo, c
 - Clip nasal magnético: Rafael pediu apagar de todas as plataformas, não criar.
 
 ## Não criados por já estarem na Amazon
-- Tala "para 3 dedos (indicador, médio, anelar)", Shopee 58271841688: as fotos, o SKU e a variação ("Mindinho e anelar") são da tala mindinho e anelar, que já está na Amazon (SKU TALA-MINDINHO). O título e o texto da Shopee falam em 3 dedos e não batem com as fotos.
+- Tala "3 dedos", Shopee 58271841688: é a mesma tala do TALA-MINDINHO (Rafael 16/12: serve do mindinho ao dedo médio, passando pelo anelar). Sem anúncio novo; fotos da Shopee adicionadas ao TALA-MINDINHO. O texto da Shopee fala em "indicador, médio e anelar" e não bate.
+
+## 16/12 ~12:30 UTC: fotos novas
+- Adesivo nasal (ADESIVO-NASAL-10 a -50): 9 fotos em todas as variações (2 recortes + 7 imagens de detalhes e benefícios montadas a partir das fotos reais, sem a marca). Ver [adesivo-nasal.md](adesivo-nasal.md).
+- Tala 3 dedos (Shopee 58271841688): Rafael confirmou que é a mesma tala, que serve do mindinho ao dedo médio, passando pelo anelar. Não foi criado anúncio novo (seria duplicado): o anúncio TALA-MINDINHO (B0HW7XZHJ4) ganhou 7 fotos da Shopee (antes tinha só 1).
