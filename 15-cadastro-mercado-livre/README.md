@@ -23,6 +23,18 @@ No ML a categoria não muda depois de publicado: para corrigir, cria-se um anún
 | MLBU5649890364 | Kit espuma fone Tune600 (um dos anúncios) | Telefonia > Telefones Headset | Áudio > Capas para Fones de Ouvido | Os outros estão em Acessórios de Áudio. |
 | MLBU5639696689 | Coador de café 103 (#7137321008388944) | Cozinha > Peneiras | Cafeteiras > Filtros Reutilizáveis | Os outros coadores estão em Filtros Reutilizáveis. |
 
+## 1b. Novos anúncios criados na categoria certa (os antigos seguem ativos)
+
+Pedido do Rafael (16/12 09:42): "Crie novos nas categorias corretas e mantém os outros ativos".
+
+| Produto | Anúncio antigo (categoria errada) | Anúncio NOVO | Categoria nova | Dados do cadastro |
+|---|---|---|---|---|
+| Meia de compressão 3/4 branca | #6536372837101585 (Moda Íntima) | #5715532269 (MLB5715532269, família MLBU6385977224), publicado 16/12 | Saúde > Ortopedia > Podologia > Meias de Compressão | Marca Palaziun, modelo "Anti Trombo 3/4", sem código universal, R$ 73,86 Clássico, frete grátis, embalagem 22x12x3 cm 0,1 kg, garantia de fábrica 30 dias, 5 fotos (as mesmas do antigo), descrição do antigo, variação personalizada "Tamanho" = P, 256 un., SKU 18598315447-Branco |
+
+Pendente: tamanhos M, G e GG (256 cada, SKU 18598315447-M/G/GG-Branco) e os outros 5 (raspador de calos, Lanbena MLBU5292765254, placa de massagem #5441489677, coador 103 #7137321008388944, espuma de fone MLBU5649890364). Em 16/12 o Mercado Livre passou a abrir a tela "Para vender, baixe a app" no navegador ao criar anúncio ou adicionar variação.
+
+Dados do raspador de calos (para o novo anúncio): Palaziun, aço inox com 10 lâminas, R$ 63,93, embalagem 20x10x4 cm, 0,15 kg (Shopee 58271850383), 7 fotos do ML #7282711802637520.
+
 ## 2. Exclusões pedidas pelo Rafael em 16/12
 
 | Produto | ML | Outras plataformas |
