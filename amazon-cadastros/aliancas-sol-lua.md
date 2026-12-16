@@ -4,7 +4,7 @@
 
 | Campo | Valor |
 |---|---|
-| Enviado em | 16/12/2026 ~05:20 UTC, "Tudo pronto" (verificação até 48 h) |
+| Enviado em | 16/12/2026 ~03:45 UTC, "Tudo pronto" (verificação até 48 h) |
 | Origem dos dados | texto ML aprovado (memória alianca-sol-lua), preço do ML |
 | Tipo de produto Amazon | RING |
 | Categoria (browse) | Moda > Feminino > Joias > Anéis (17682096011) |
