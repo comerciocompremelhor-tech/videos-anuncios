@@ -66,3 +66,4 @@ Situação em 14/12/2026, lida no painel do vendedor da Shopee. Cada produto tra
 - [S57. COLAR CONE ELIZABETANO MACIO PARA GATOS E CÃES (NOVO NA SHOPEE)](057-s57-colar-cone-elizabetano-macio-para-gatos-e-caes-novo-na-shopee.md)
 - [S58. SHOPEE 16/12/2026: EXCLUSÕES E CORREÇÃO DE CATEGORIAS](058-s58-shopee-16-12-exclusoes-e-correcao-de-categorias.md)
 - [S59. SHOPEE 16/12/2026: DESCRIÇÕES NOVAS (anúncios com categoria corrigida)](059-s59-shopee-16-12-descricoes-novas.md)
+- [S60. SHOPEE 16/12/2026: TEXTOS APROVADOS REPUBLICADOS, VARIAÇÕES DA MEIA E EXCLUSÃO](060-s60-shopee-16-12-textos-aprovados-variacoes-e-exclusao.md)
