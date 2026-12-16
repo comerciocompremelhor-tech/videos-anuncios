@@ -22,5 +22,5 @@ B2: ACOMPANHA O CRESCIMENTO: várias formas de uso, de 0 a 3 meses até acima de
 B3: PESO BEM DISTRIBUÍDO: cintura e ombros dividem o peso para passeios mais confortáveis.
 B4: SEGURANÇA E CONFORTO: cintos reforçados com fivelas firmes, base antiderrapante, almofadas macias e apoio para a cabeça.
 B5: MEDIDAS: 0 a 48 meses, até cerca de 25 kg, cintura de 71 a 110 cm, cinto de 115 cm, assento 23 x 15 cm.
-GARANTIA: 30 dias de garantia de fábrica
+GARANTIA: 7 dias (Rafael 16/12 20:38 UTC: 7 dias em todos os anúncios do canguru)
 ```
