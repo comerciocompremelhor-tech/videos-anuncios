@@ -10,6 +10,7 @@ Cada arquivo traz o que foi preenchido no Seller Central para o produto: tipo, c
 - [Afiador de facas 3 estágios](afiador-faca.md)
 - [Par de alianças Sol e Lua ajustáveis (2 tamanhos)](aliancas-sol-lua.md)
 - [Torneira monocomando curva inox 304 (3 cores)](torneira-monocomando.md)
+- [Cinto Isofix para cadeirinha e assento de carro](cinto-isofix.md)
 
 ## Fora da Amazon (pedido do Rafael, 16/12/2026)
 - Seringa injetora de tempero: excluída de todas as plataformas, não criar.
