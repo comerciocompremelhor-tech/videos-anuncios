@@ -17,6 +17,8 @@ Cada arquivo traz o que foi preenchido no Seller Central para o produto: tipo, c
 - [Pá peneira para areia de gato inox](pa-areia-gato.md)
 - [Bico esguicho para mangueira (latão)](bico-mangueira.md)
 - [Meia palmilha com almofada de silicone (arco do pé)](meia-palmilha.md)
+- [Kit aplicador de lentes de contato (ventosa, pinça e estojo)](aplicador-lentes.md)
+- [Canguru ergonômico com assento hipseat (rascunho)](canguru-hipseat.md)
 
 ## Fora da Amazon (pedido do Rafael, 16/12/2026)
 - Seringa injetora de tempero: excluída de todas as plataformas, não criar.
