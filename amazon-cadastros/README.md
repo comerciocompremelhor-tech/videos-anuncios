@@ -7,6 +7,7 @@ Cada arquivo traz o que foi preenchido no Seller Central para o produto: tipo, c
 - [Colar cone elizabetano macio (donut) para gatos e cães (P e M)](colar-cone-donut.md)
 - [Munhequeira com tala rígida removível](munhequeira-tala.md)
 - [Kit limpador de ouvido 6 peças inox (estojo retira-cera)](estojo-retira-cera.md)
+- [Afiador de facas 3 estágios](afiador-faca.md)
 
 ## Fora da Amazon (pedido do Rafael, 16/12/2026)
 - Seringa injetora de tempero: excluída de todas as plataformas, não criar.
