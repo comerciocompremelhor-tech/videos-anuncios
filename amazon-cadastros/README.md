@@ -31,6 +31,7 @@ Cada arquivo traz o que foi preenchido no Seller Central para o produto: tipo, c
 - Seringa injetora de tempero: excluída de todas as plataformas, não criar.
 - Trava de geladeira (kit 2 e a com cadeado): excluída de todas as plataformas, não criar.
 - Clip nasal magnético: Rafael pediu apagar de todas as plataformas, não criar.
+- Rolinho massageador facial inox (Shopee 58216413499): o cabo do produto é gravado "PALAZIUN" (e as caixas também). Anunciar como Genérico daria "uso indevido de marca", o mesmo problema que deixou a conta Em risco em 16/12. Fica fora até a marca Palaziun ser aprovada na Amazon (nota fiscal), como os alicates. Rascunho R00ZEBTMWRHFJMTAG068 com texto, não enviado.
 - Desentupidor de ralo flexível: não existe no estoque (Rafael 16/12 14:42); excluir de todas as plataformas. A Amazon não tinha anúncio; não criar.
 
 ## Não criados por já estarem na Amazon
