@@ -37,3 +37,8 @@ Pedido do Rafael (16/12): título não muda; descrição e fotos melhorar quando
 - "Kit Envelopes de Segurança ... Vários Tamanhos" (R$ 21,90, 0 vendas): oferecia 50, 100 ou 250 envelopes com um preço só.
 - Rafael (16/12): excluir este anúncio e todos os outros assim, em todas as plataformas. Excluído na Shopee 16/12 (status conferido: excluído).
 - Varredura dos 213 anúncios ativos da Shopee sem variação: nenhum outro oferece várias quantidades ou tamanhos com um preço só.
+
+## Exclusão: desentupidor de ralo 58217785374
+
+- "Desentupidor de Ralos multiuso Pia Flexível Com Pegador na Ponta Cozinha 90 CM" (R$ 23,85, 0 vendas, 1 visita).
+- Rafael (16/12 14:42): o produto não existe no estoque; excluir todos os anúncios dele em todas as plataformas. Era o único anúncio dele na Shopee. Excluído 16/12 (status conferido: excluído).
