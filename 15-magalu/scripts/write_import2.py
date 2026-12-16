@@ -2,10 +2,11 @@
 import json, openpyxl, sys, re
 exec(open('/tmp/mg2/catmap.py').read())
 CAT.update({12:'Bracelete',43:'Bracelete',106:'Bracelete',107:'Bracelete',108:'Bracelete',114:'Bracelete',13:'Filtro de Café',38:'Mangueira',
-            53:'Massagem',70:'Massagem',121:'Massagem',122:'Massagem',87:'Rolo de Massagem',112:'Rolo de Massagem',95:'Conector Hidráulico'})
+            53:'Massagem',70:'Massagem',121:'Massagem',122:'Massagem',87:'Rolo de Massagem',112:'Rolo de Massagem',95:'Conector Hidráulico',105:'Maleta de Manicure'})
 EXTRA={92:[('Tipo de Bandeja','Decorativa'),('Formato','Oval'),('Tamanho','23 x 9,5 cm'),('Cor','Dourado')],
        96:[('Tipo de Escova','Manual'),('Classificação','Bebê'),('Cor','Transparente'),('Quantidade','1')],
-       130:[('Gênero','Feminino')]}
+       130:[('Gênero','Feminino')],35:[('Cor','Cobre')],76:[('Tamanho','12 cm')],66:[('Cor','Vermelho')]}
+VARX={66:[('Cor','Vermelho')],96:[('Cor','Transparente')]}
 FORA={34,100,125}   # meias (pedem tamanho do calçado) e trava cadeado (excluída)
 rows=[x for x in json.load(open('/tmp/mg/rows_full.json')) if x['n'] not in FORA]
 only=set(map(int,sys.argv[2].split(','))) if len(sys.argv)>2 else None
@@ -30,6 +31,7 @@ for k,x in enumerate(rows):
         if d.get(k2): put(R,h,round(float(d[k2])/100,3))
     for i,u in enumerate(x['imgs'][:6],1): put(R,f'IMAGEM_{i}',u)
     attrs=[(a,fix(v)) for a,v in (x['attrs'] or [])][:3] if cnt[x['n']]>1 else []
+    if not attrs and x['n'] in VARX: attrs=VARX[x['n']]
     for i,(a,v) in enumerate(attrs,1): put(R,f'Atributo_variacao_{i}',a); put(R,f'Valor_variacao_{i}',v)
     put(R,'Registro do produto ANVISA','Não se Aplica'); put(R,'Registro do produto Ministério da Agricultura (MAPA)','Não se Aplica')
     modelo=re.sub(r'\s*\(.*?\)','',x['nome']).strip()[:60]
