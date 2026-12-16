@@ -13,6 +13,7 @@ Cada arquivo traz o que foi preenchido no Seller Central para o produto: tipo, c
 - [Cinto Isofix para cadeirinha e assento de carro](cinto-isofix.md)
 - [Tala de dedo ajustável com placa de alumínio](tala-dedo-aluminio.md)
 - [Fita adesiva para orelha de abano e lace front](fita-orelha.md)
+- [Adesivo nasal anti ronco (10 a 50 unidades)](adesivo-nasal.md)
 
 ## Fora da Amazon (pedido do Rafael, 16/12/2026)
 - Seringa injetora de tempero: excluída de todas as plataformas, não criar.
