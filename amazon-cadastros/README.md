@@ -18,6 +18,7 @@ Cada arquivo traz o que foi preenchido no Seller Central para o produto: tipo, c
 ## Fora da Amazon (pedido do Rafael, 16/12/2026)
 - Seringa injetora de tempero: excluída de todas as plataformas, não criar.
 - Trava de geladeira (kit 2 e a com cadeado): excluída de todas as plataformas, não criar.
+- Clip nasal magnético: Rafael pediu apagar de todas as plataformas, não criar.
 
 ## Não criados por já estarem na Amazon
 - Tala "para 3 dedos (indicador, médio, anelar)", Shopee 58271841688: as fotos, o SKU e a variação ("Mindinho e anelar") são da tala mindinho e anelar, que já está na Amazon (SKU TALA-MINDINHO). O título e o texto da Shopee falam em 3 dedos e não batem com as fotos.
