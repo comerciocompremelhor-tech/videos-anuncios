@@ -22,7 +22,7 @@
 <tr class="even">
 <td><strong>Mercado Livre – anúncios e preço</strong></td>
 <td><p>• #4614526291 (R$ 80,62, frete grátis) – SKU GARGANTA – fotos: Parte 5, ML154</p>
-<p>• #5695746511 (R$ 80,62, catálogo) – SKU GARGANTA – catálogo – fotos: Parte 5, ML79</p></td>
+<p>• #5695746511 (R$ 120,00 desde 16/12, catálogo) – SKU GARGANTA – catálogo – fotos: Parte 5, ML79</p></td>
 </tr>
 <tr class="odd">
 <td><strong>Shopee – anúncios e preço</strong></td>
