@@ -103,6 +103,7 @@ Conteúdo do arquivo Word "Descrição de Produtos com fotos", organizado por pa
   - [S56. MEIA DE COMPRESSÃO 7/8 – AGORA COM TAMANHOS P, M, G E GG (atualiza a S50)](04-parte-3-anuncios-shopee-textos-publicados-precos-f/056-s56-meia-de-compressao-7-8-agora-com-tamanhos-p-m-g-e-gg-atu.md)
   - [S57. COLAR CONE ELIZABETANO MACIO PARA GATOS E CÃES (NOVO NA SHOPEE)](04-parte-3-anuncios-shopee-textos-publicados-precos-f/057-s57-colar-cone-elizabetano-macio-para-gatos-e-caes-novo-na-shopee.md)
   - [S58. SHOPEE 16/12/2026: EXCLUSÕES E CORREÇÃO DE CATEGORIAS](04-parte-3-anuncios-shopee-textos-publicados-precos-f/058-s58-shopee-16-12-exclusoes-e-correcao-de-categorias.md)
+  - [S59. SHOPEE 16/12/2026: DESCRIÇÕES NOVAS (anúncios com categoria corrigida)](04-parte-3-anuncios-shopee-textos-publicados-precos-f/059-s59-shopee-16-12-descricoes-novas.md)
 
 ## [Parte 4 – Anúncios TikTok Shop (textos publicados + preços + fotos)](05-parte-4-anuncios-tiktok-shop-textos-publicados-pre/README.md)
   - [T1. Kit espuma para fone (Tune600/T500/T510BT/T450)](05-parte-4-anuncios-tiktok-shop-textos-publicados-pre/001-t1-kit-espuma-para-fone-tune600-t500-t510bt-t450.md)
