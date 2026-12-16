@@ -25,6 +25,7 @@ Cada arquivo traz o que foi preenchido no Seller Central para o produto: tipo, c
 - [Trava de segurança portátil para porta](trava-portatil-porta.md)
 - [Kit Estojo para Lentes de Contato com Espelho](kit-estojo-lentes.md)
 - [Raspador removedor de calos inox com 10 lâminas](raspador-calos.md)
+- [Torneira monocomando cascata preta fosca](torneira-cascata.md)
 
 ## Fora da Amazon (pedido do Rafael, 16/12/2026)
 - Seringa injetora de tempero: excluída de todas as plataformas, não criar.
