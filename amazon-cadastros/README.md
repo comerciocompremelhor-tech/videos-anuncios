@@ -22,6 +22,7 @@ Cada arquivo traz o que foi preenchido no Seller Central para o produto: tipo, c
 - [Par de luvas anticorte (rascunho)](luva-anticorte.md)
 - [Colete guia infantil 2 em 1 (rascunho)](colete-guia-infantil.md)
 - [Clip dilatador nasal kit 2 unidades (3 cores)](clip-dilatador-nasal.md)
+- [Trava de segurança portátil para porta](trava-portatil-porta.md)
 
 ## Fora da Amazon (pedido do Rafael, 16/12/2026)
 - Seringa injetora de tempero: excluída de todas as plataformas, não criar.
