@@ -1,0 +1,127 @@
+# 32. CORTADOR MANUAL 2 EM 1 PARA CERÂMICA, PORCELANATO, AZULEJO, VIDRO E ESPELHO
+
+[← Parte 1 – Textos publicados no Mercado Livre + fotos](README.md)
+
+
+**Título no ML:** Ferramenta De Corte Manual De Cerâmica Vidro Faca Pisos Pedr
+
+**Anúncios no ML com este texto:** \#5434238477 (catálogo), \#7889733794746896 (fora do catálogo) – ambos R\$ 86,35
+
+**Preço (página do anúncio em 14/12):** R\$ 86,35
+
+**Fotos (6 de 10 no anúncio):**
+
+| <img src="../fotos/image154.jpg" style="width:2.3622in;height:2.36693in" /> | <img src="../fotos/image155.jpg" style="width:2.3622in;height:4.19528in" /> | <img src="../fotos/image156.jpg" style="width:2.3622in;height:2.35748in" /> |
+|----------------------------------------------------------------------------------|----------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
+| <img src="../fotos/image157.jpg" style="width:2.3622in;height:2.31496in" /> | <img src="../fotos/image158.jpg" style="width:2.3622in;height:2.35748in" /> | <img src="../fotos/image159.jpg" style="width:2.3622in;height:2.34331in" /> |
+
+**Descrição:**
+
+CORTADOR MANUAL 2 EM 1 PARA CERÂMICA, PORCELANATO, AZULEJO, VIDRO E ESPELHO
+
+Corte limpo e preciso sem precisar de máquina! Com este cortador manual 2 em 1 você risca e quebra a peça com a mesma ferramenta, de forma simples, segura e uniforme, em casa ou na obra.
+
+O QUE VEM NA EMBALAGEM
+
+\- 1 cortador e quebrador 2 em 1
+
+\- 2 cabeças de corte extras de tungstênio
+
+\- 1 chave para ajuste e troca da cabeça
+
+\- 1 bisnaga vazia para você colocar o óleo lubrificante (óleo não incluso)
+
+PARA QUE SERVE
+
+Para cortar e quebrar cerâmica, porcelanato, azulejo, vidro e espelho em linha reta. Ideal para acabamentos em banheiros e cozinhas, recortes para tomadas e interruptores, ajustes de revestimento e pequenos reparos.
+
+VANTAGENS
+
+\- 2 em 1: corta e quebra na mesma ferramenta, sem precisar de outra.
+
+\- Cabeça de corte de tungstênio: alta dureza e durabilidade.
+
+\- Corpo metálico reforçado em liga de alumínio: resistente e firme na mão.
+
+\- Cabo anatômico: pegada confortável e mais controle durante o corte.
+
+\- Ajuste de pressão: você regula a força da quebra conforme o material.
+
+\- Peças substituíveis: já vem com 2 cabeças extras e a chave para trocar.
+
+\- Menos esforço e mais precisão do que ferramentas comuns.
+
+MODO DE USO
+
+1\. Marque a linha de corte na peça.
+
+2\. Faça o risco: passe a cabeça de corte sobre a linha, de uma só vez, com pressão constante.
+
+3\. Posicione a ferramenta sobre a linha riscada.
+
+4\. Aperte o manípulo: a peça quebra exatamente na linha do risco.
+
+Dica: coloque óleo lubrificante (não incluso) na bisnaga e use na cabeça de corte para um risco mais suave e para aumentar a vida útil da peça.
+
+CARACTERÍSTICAS
+
+\- Marca: CorteFacil
+
+\- Tipo: cortador manual 2 em 1 (corte e quebra)
+
+\- Material: liga de alumínio + ABS, cabeça de corte de tungstênio
+
+\- Comprimento total: 125 mm
+
+\- Altura ajustável: 160 a 190 mm
+
+\- Largura da cabeça: 15 mm
+
+\- Peso aproximado: 260 g
+
+\- Indicado para: cerâmica, porcelanato, azulejo, vidro e espelho
+
+GARANTIA
+
+30 dias de garantia de fábrica.
+
+PERGUNTAS FREQUENTES
+
+Corta porcelanato?
+
+Sim. É indicado para cerâmica, porcelanato, azulejo, vidro e espelho.
+
+Qual espessura ele corta?
+
+Serve para vidros, azulejos e porcelanatos em geral, nas espessuras usadas em casa e em obra.
+
+Faz corte curvo ou redondo?
+
+Ele foi feito para cortes em linha reta. Para recortes de tomada, faça vários cortes retos.
+
+Preciso de outra ferramenta para quebrar a peça?
+
+Não. Ele risca e quebra na mesma ferramenta.
+
+A cabeça de corte gasta? Tem reposição?
+
+Com o uso, a cabeça pode desgastar. Por isso o kit já vem com 2 cabeças extras de tungstênio e a chave para a troca.
+
+Precisa usar óleo? Vem junto?
+
+O óleo não vem junto: o kit traz a bisnaga vazia para você abastecer. O óleo deixa o risco mais suave e conserva a cabeça de corte por mais tempo.
+
+Serve para quem não é profissional?
+
+Sim. O uso é simples: riscar, posicionar e apertar. Recomendamos testar antes em um pedaço que sobrou.
+
+É seguro?
+
+Sim, desde que usado com cuidado. Use luvas e óculos de proteção, principalmente ao cortar vidro e espelho.
+
+Tem garantia?
+
+Sim, 30 dias de garantia de fábrica.
+
+Estamos à disposição para esclarecer qualquer dúvida antes e depois da compra. Nossa intenção é esclarecer ao máximo para o cliente ficar à vontade e certo do produto, que fará bem para ele.
+
