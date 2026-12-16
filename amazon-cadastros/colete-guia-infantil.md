@@ -1,14 +1,18 @@
-# Colete guia infantil 2 em 1 (rascunho)
+# Colete guia infantil 2 em 1
 
 [← Cadastros na Amazon](README.md)
 
 | Campo | Valor |
 |---|---|
-| Status | RASCUNHO (não enviado), draft G12S07FVCXWXSM77ZH67, 16/12/2026 ~15:15 UTC |
+| Status | ENVIADO 17/12/2026 ~00:05 UTC ("Oferta enviada"), ex-rascunho G12S07FVCXWXSM77ZH67 |
+| SKU | COLETE-GUIA-INFANTIL |
 | Tipo de produto | BABY_PRODUCT |
 | Categoria (browse) | Bebês > Segurança > Cintos, Guias e Segurança (17540102011) |
-| Pendência | A Amazon exige "Composição do material" em % (ex.: 60% Poliéster, 40% Algodão). Sabemos só os materiais (algodão na pulseira, cabo com núcleo de aço, PVC e silicone), sem %: falta o Rafael informar. |
-| Preço previsto | R$ 114,87 (ML #6545522661029647) |
+| Composição | 100% Poliéster (Rafael 16/12 20:38 UTC) |
+| Oferta | R$ 114,87, 256 un., Novo, envio pelo vendedor (FBM), modelo padrão da Amazon |
+| Idade | mínima 12 meses (Shopee: "Idade mínima recomendada: 1 ano"); máxima 72 meses (campo obrigatório; estimativa minha, sem fonte: confirmar com o Rafael) |
+| Detalhes | 1 unidade; fonte de energia Manual; peso 350 g; medidas do item 22 x 18 x 8 cm (embalagem Shopee 58216337826) |
+| Segurança | Origem China; perigosos Não aplicável; restrição de idade Não; certificação externa Não aplicável; garantia não informada |
 | Dados disponíveis | A partir de 1 ano (12 meses); peso 0,3 kg; embalagem 25 x 18 x 7 cm (Shopee 58271867981); cabo 250 cm |
 | Preenchido | Público Crianças, fabricante Genérico, cor Azul, não sensível ao calor, não expira, marca Genérico, sem ID |
 | Fotos | 9 do ML; principal com fundo branco |
