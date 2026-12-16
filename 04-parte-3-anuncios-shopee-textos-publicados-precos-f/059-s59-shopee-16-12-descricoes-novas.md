@@ -119,19 +119,21 @@ Força e precisão para o trabalho no campo! A tesoura Guang Rong 8813 tem lâmi
 
 💬 Estamos à disposição para esclarecer qualquer dúvida antes e depois da compra. Nossa intenção é esclarecer ao máximo para você ficar à vontade e certo do produto.
 
-## Piscina infantil de plástico rígido 500 litros (texto corrigido pelo Rafael: não é inflável; garantia 7 dias com o fabricante)
+## Piscina infantil de plástico rígido 500 litros (texto corrigido pelo Rafael: semirrígida e dobrável, não é inflável; garantia 7 dias com o fabricante)
 
 **Anúncios na Shopee:** 58214481378, 58271850762, 58216329559
 
 **Descrição publicada:**
 
-🌊 PISCINA INFANTIL DE PLÁSTICO RÍGIDO 500 LITROS – 152 CM, ESTAMPA FUNDO DO MAR
+🌊 PISCINA INFANTIL SEMIRRÍGIDA E DOBRÁVEL 500 LITROS – 152 CM, ESTAMPA FUNDO DO MAR
 
 Diversão garantida nos dias de calor! Piscina redonda e colorida, com estampa de fundo do mar, para a criançada brincar na água no quintal, na varanda ou no jardim.
 
 ⭐ VANTAGENS
 
-\- Plástico rígido: não é inflável, não precisa encher de ar
+\- Semirrígida: não é inflável, não precisa encher de ar
+
+\- Dobrável: fácil de guardar quando não estiver em uso
 
 \- Sem peças para montar: é só colocar água e usar
 
@@ -151,7 +153,7 @@ Diversão garantida nos dias de calor! Piscina redonda e colorida, com estampa d
 
 \- Formato: redondo
 
-\- Material: plástico rígido
+\- Material: plástico semirrígido, dobrável
 
 \- Cor: azul com estampa colorida
 
@@ -161,7 +163,9 @@ Crianças devem usar a piscina sempre com a supervisão de um adulto.
 
 ❓ DÚVIDAS FREQUENTES
 
-Precisa encher de ar? Não. Ela é de plástico rígido, não é inflável.
+Precisa encher de ar? Não. Ela é semirrígida, não é inflável.
+
+Dá para guardar? Sim, ela é dobrável.
 
 Precisa montar? Não, não tem peças para montar.
 
