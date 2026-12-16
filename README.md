@@ -381,3 +381,5 @@ Conteúdo do arquivo Word "Descrição de Produtos com fotos", organizado por pa
   - [Cinto isofix](14-parte-10-videos-dos-anuncios/031-cinto-isofix.md)
   - [Par de luvas antimordida](14-parte-10-videos-dos-anuncios/032-par-de-luvas-antimordida.md)
 
+
+## [Cadastros na Amazon (respostas dos formulários)](amazon-cadastros/README.md)
