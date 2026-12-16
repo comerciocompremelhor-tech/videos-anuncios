@@ -63,39 +63,6 @@ https://down-br.img.susercontent.com/file/sg-11134201-8259e-muwjceczg3cyb2</p></
 
 Links de todas as fotos: 1) https://down-br.img.susercontent.com/file/sg-11134201-8259e-muwjceczg3cyb2 2) https://down-br.img.susercontent.com/file/sg-11134201-8258f-muwjcegn7n5wc8 3) https://down-br.img.susercontent.com/file/sg-11134201-825al-muwjceryaghs96 4) https://down-br.img.susercontent.com/file/sg-11134201-82586-muwjceemvcp0ea 5) https://down-br.img.susercontent.com/file/sg-11134201-8259a-muwjceg94k5hb6 6) https://down-br.img.susercontent.com/file/sg-11134201-8259e-muwjcg11m3ghdc 7) https://down-br.img.susercontent.com/file/sg-11134201-825b1-muwjce4vfl6x90 8) https://down-br.img.susercontent.com/file/sg-11134201-8258l-muwjced3z18n7c 9) https://down-br.img.susercontent.com/file/sg-11134201-8258t-muwjceqe55adf0
 
-### SH3. 2 Trava Tranca Cadeado P/ Geladeira Armário Guarda Roupa Kit Cor Branco - SEGURANÇA ANTES DE ACONTECER O PIOR
-
-**Anúncio 22599384096 – SKU MLB35938057 – 5 fotos**
-
-<table>
-<colgroup>
-<col style="width: 20%" />
-<col style="width: 20%" />
-<col style="width: 20%" />
-<col style="width: 20%" />
-<col style="width: 20%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th><p><img src="../fotos/image1420.jpg" style="width:1.1811in;height:1.1811in" /></p>
-<p>Capa (foto 1)<br />
-https://down-br.img.susercontent.com/file/sg-11134201-8262c-ml6wd6fb400f9e</p></th>
-<th><p><img src="../fotos/image1420.jpg" style="width:1.1811in;height:1.1811in" /></p>
-<p>Branco<br />
-https://down-br.img.susercontent.com/file/sg-11134201-8260j-ml6wd85idnv11a</p></th>
-<th><p><img src="../fotos/image1421.jpg" style="width:1.1811in;height:1.1811in" /></p>
-<p>Preto/Branco<br />
-https://down-br.img.susercontent.com/file/sg-11134201-8260i-ml6wd82zwah9b2</p></th>
-<th></th>
-<th></th>
-</tr>
-</thead>
-<tbody>
-</tbody>
-</table>
-
-Links de todas as fotos: 1) https://down-br.img.susercontent.com/file/sg-11134201-8262c-ml6wd6fb400f9e 2) https://down-br.img.susercontent.com/file/sg-11134201-825zk-ml6wd6sgpursd4 3) https://down-br.img.susercontent.com/file/sg-11134201-8260j-ml6wd6ty0ky550 4) https://down-br.img.susercontent.com/file/sg-11134201-8260r-ml6wd7aykg007d 5) https://down-br.img.susercontent.com/file/sg-11134201-8260y-ml6wd6b1572l97
-
 ### SH4. 20 Óculos Canudo para Festa de Aniverário Festa Lembrancinha
 
 **Anúncio 58221819677 – SKU 23394329905 – 7 fotos**
