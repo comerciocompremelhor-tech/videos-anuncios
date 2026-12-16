@@ -39,7 +39,7 @@ Dados do raspador de calos (para o novo anúncio): Palaziun, aço inox com 10 l�
 
 Pedido do Rafael (16/12 13:53 e 14:07): excluir anúncios com variações de quantidade a preço igual; 14:12: "vamos corrigir o anúncio então e republicar no ML e claro, corrigir nas outras plataformas".
 
-- Antigo #2803016905917394 (todas as quantidades a R$ 86,24): EXCLUÍDO. 12 variações saíram às 14:12 UTC; 3 que deram erro saíram em ~15:00 UTC.
+- Antigo #2803016905917394 (todas as quantidades a R$ 86,24): EXCLUÍDO. 12 variações saíram às 14:12 UTC; 3 que deram erro saíram às ~14:38 UTC.
 - Novo: família #8906440480182866 (página do produto MLBU6390660484), categoria Saúde > Cuidado da Saúde > Tratamentos Respiratórios > Tiras Nasais, fora do catálogo.
 - No ML, a categoria Tiras Nasais não aceita variação de quantidade. Cada quantidade é um anúncio com Formato de venda "Pack" (campo "Quantidade de tiras"). O ML junta os 5 anúncios numa família só.
 
