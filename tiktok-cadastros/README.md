@@ -4,7 +4,8 @@ Respostas dos formulários do TikTok Shop para os produtos únicos que faltavam.
 
 - [Gravador de voz 8GB](gravador-de-voz.md): em análise
 - [Conector Y de latão 3/4](conector-y.md): em análise
-- [Placa gua sha onda](gua-sha-onda.md): em análise
+- [Placa gua sha onda](gua-sha-onda.md): ativo
+- [Placa gua sha com bolsinha cinza](gua-sha-bolsa.md): em análise
 - [Carimbo almofada](carimbo-almofada.md): rejeitado (TikTok só aceita na categoria de bebê, restrita)
 
 ## Fora do TikTok (categoria restrita, sem documentos)

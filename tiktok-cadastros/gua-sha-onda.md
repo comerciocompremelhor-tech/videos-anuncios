@@ -3,7 +3,7 @@
 | Campo | Valor |
 |---|---|
 | ID TikTok | 1739173161371272632 |
-| Situação | Em análise (enviado 16/12/2026) |
+| Situação | Ativo (aprovado 16/12/2026) |
 | Título | Placa Gua Sha Facial Em Aço Inox Anti Ruga Com Design Ergonômico E Superfície Polida Para Massagem |
 | Categoria | Beleza e cuidados pessoais > Banho e cuidados corporais > Massageadores manuais |
 | Marca | Sem marca |
