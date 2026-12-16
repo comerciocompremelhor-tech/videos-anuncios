@@ -4,7 +4,7 @@
 
 | Campo | Valor |
 |---|---|
-| Enviado em | 16/12/2026 ~04:25 UTC, "Tudo pronto" (verificação até 48 h) |
+| Enviado em | 16/12/2026 ~04:10 UTC, "Tudo pronto" (verificação até 48 h) |
 | Origem dos dados | texto ML publicado (cinto-isofix-final.txt), família ML #1772664338572563, preço ML |
 | Tipo de produto Amazon | BABY_PRODUCT (a Amazon sugeriu "Assento de carro", recusado: é só o cinto) |
 | Categoria (browse) | Bebês > Passeio e Viagem > Bebê Conforto, Cadeiras para Auto e Acessórios > Acessórios > Outros (Acessórios) (17540156011) |
