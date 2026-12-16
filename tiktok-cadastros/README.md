@@ -4,6 +4,7 @@ Respostas dos formulários do TikTok Shop para os produtos únicos que faltavam.
 
 - [Gravador de voz 8GB](gravador-de-voz.md): em análise
 - [Conector Y de latão 3/4](conector-y.md): em análise
+- [Placa gua sha onda](gua-sha-onda.md): em análise
 - [Carimbo almofada](carimbo-almofada.md): rejeitado (TikTok só aceita na categoria de bebê, restrita)
 
 ## Fora do TikTok (categoria restrita, sem documentos)
@@ -11,6 +12,7 @@ Respostas dos formulários do TikTok Shop para os produtos únicos que faltavam.
 - Canguru, escova dedeira, abafador infantil, cinto isofix, carimbo: Bebê e maternidade
 
 ## Excluídos de todas as plataformas (pedido do Rafael)
+- Desentupidor de ralo flexível (não existe no estoque; nunca esteve no TikTok)
 - Óculos de motocross, clip nasal magnético, mola aérea, binóculo, fechador de porta, seringa injetora de tempero, trava tranca de geladeira (kit 2 e com cadeado)
 
 ## Ajustes em anúncios existentes (16/12/2026)
