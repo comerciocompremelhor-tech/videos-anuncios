@@ -381,3 +381,4 @@ Conteúdo do arquivo Word "Descrição de Produtos com fotos", organizado por pa
   - [Cinto isofix](14-parte-10-videos-dos-anuncios/031-cinto-isofix.md)
   - [Par de luvas antimordida](14-parte-10-videos-dos-anuncios/032-par-de-luvas-antimordida.md)
 
+## [Parte 11 – Cadastro no Mercado Livre: categorias erradas, exclusões e produtos que faltam (16/12/2026)](15-cadastro-mercado-livre/README.md)
