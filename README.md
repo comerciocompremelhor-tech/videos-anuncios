@@ -101,6 +101,8 @@ Conteúdo do arquivo Word "Descrição de Produtos com fotos", organizado por pa
   - [S54. COLAR CACHECOL PÓS-CIRÚRGICO PARA GATOS (NOVO NA SHOPEE)](04-parte-3-anuncios-shopee-textos-publicados-precos-f/054-s54-colar-cachecol-pos-cirurgico-para-gatos-novo-na-shopee.md)
   - [S55. TALA DE ALUMÍNIO PARA DEDO](04-parte-3-anuncios-shopee-textos-publicados-precos-f/055-s55-tala-de-aluminio-para-dedo.md)
   - [S56. MEIA DE COMPRESSÃO 7/8 – AGORA COM TAMANHOS P, M, G E GG (atualiza a S50)](04-parte-3-anuncios-shopee-textos-publicados-precos-f/056-s56-meia-de-compressao-7-8-agora-com-tamanhos-p-m-g-e-gg-atu.md)
+  - [S57. COLAR CONE ELIZABETANO MACIO PARA GATOS E CÃES (NOVO NA SHOPEE)](04-parte-3-anuncios-shopee-textos-publicados-precos-f/057-s57-colar-cone-elizabetano-macio-para-gatos-e-caes-novo-na-shopee.md)
+  - [S58. SHOPEE 16/12/2026: EXCLUSÕES E CORREÇÃO DE CATEGORIAS](04-parte-3-anuncios-shopee-textos-publicados-precos-f/058-s58-shopee-16-12-exclusoes-e-correcao-de-categorias.md)
 
 ## [Parte 4 – Anúncios TikTok Shop (textos publicados + preços + fotos)](05-parte-4-anuncios-tiktok-shop-textos-publicados-pre/README.md)
   - [T1. Kit espuma para fone (Tune600/T500/T510BT/T450)](05-parte-4-anuncios-tiktok-shop-textos-publicados-pre/001-t1-kit-espuma-para-fone-tune600-t500-t510bt-t450.md)
