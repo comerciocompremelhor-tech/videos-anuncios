@@ -27,6 +27,7 @@ Cada arquivo traz o que foi preenchido no Seller Central para o produto: tipo, c
 - [Raspador removedor de calos inox com 10 lâminas](raspador-calos.md)
 - [Torneira monocomando cascata preta fosca](torneira-cascata.md)
 - [Pulseira de pedra obsidiana 8 mm](pulseira-obsidiana.md)
+- [Navalhete profissional com 2 lâminas](navalhete.md)
 
 ## Fora da Amazon (pedido do Rafael, 16/12/2026)
 - Seringa injetora de tempero: excluída de todas as plataformas, não criar.
