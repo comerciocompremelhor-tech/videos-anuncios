@@ -18,7 +18,7 @@ Cada arquivo traz o que foi preenchido no Seller Central para o produto: tipo, c
 - [Bico esguicho para mangueira (latão)](bico-mangueira.md)
 - [Meia palmilha com almofada de silicone (arco do pé)](meia-palmilha.md)
 - [Kit aplicador de lentes de contato (ventosa, pinça e estojo)](aplicador-lentes.md)
-- [Canguru ergonômico com assento hipseat (rascunho)](canguru-hipseat.md)
+- [Canguru ergonômico com assento hipseat](canguru-hipseat.md)
 - [Par de luvas anticorte (rascunho)](luva-anticorte.md)
 - [Colete guia infantil 2 em 1 (rascunho)](colete-guia-infantil.md)
 - [Clip dilatador nasal kit 2 unidades (3 cores)](clip-dilatador-nasal.md)

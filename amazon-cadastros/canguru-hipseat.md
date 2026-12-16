@@ -1,14 +1,21 @@
-# Canguru ergonômico com assento hipseat (rascunho)
+# Canguru ergonômico com assento hipseat
 
 [← Cadastros na Amazon](README.md)
 
 | Campo | Valor |
 |---|---|
-| Status | RASCUNHO (não enviado), draft FTVSAQ56KJ9HXB781Q0S, 16/12/2026 ~14:45 UTC |
+| Status | ENVIADO 16/12/2026 ~23:50 UTC ("Oferta enviada"), ex-rascunho FTVSAQ56KJ9HXB781Q0S |
+| SKU | CANGURU-HIPSEAT |
 | Tipo de produto | BABY_CARRIER (Canguru Porta Bebê) |
 | Categoria (browse) | Bebês > Passeio e Viagem > Transportadores e Acessórios > Transportadores para Bebês e Crianças (23718391011) |
-| Pendência | A Amazon exige "Composição do material" em % (ex.: 100% Poliéster). Não temos o material confirmado do canguru hipseat (ML #7408199259699664 / Shopee 22199876519): falta o Rafael informar. |
-| Preço previsto | R$ 212,63 |
+| Composição | 100% Poliéster (Rafael 16/12 20:38 UTC) |
+| Marca / ID | Genérico, sem ID de produto; fabricante Genérico |
+| Cor (mapa) | Azul |
+| Oferta | R$ 212,63, 256 un., Novo, envio pelo vendedor (FBM), modelo padrão da Amazon |
+| Medidas do item | 28 x 23 x 12 cm (embalagem Shopee), 600 g (atributo Shopee) |
+| Idade mínima / peso máx. | 0 meses / 25 kg |
+| Segurança | Origem China; produtos perigosos: Não aplicável; restrição de idade: Não; certificação externa: Não aplicável |
+| Garantia | 7 dias de garantia |
 | Dados disponíveis | 0 a 48 meses; até ~25 kg; cintura 71 a 110 cm; cinto 115 cm; assento 23 x 15 cm, altura 20 cm; peso 0,87 kg e embalagem 28 x 23 x 12 cm (Shopee) |
 | Fotos | 8 do ML (fora a "Compre conosco... qualidade garantida") |
 
