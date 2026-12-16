@@ -68,3 +68,4 @@ Situação em 14/12/2026, lida no painel do vendedor da Shopee. Cada produto tra
 - [S59. SHOPEE 16/12/2026: DESCRIÇÕES NOVAS (anúncios com categoria corrigida)](059-s59-shopee-16-12-descricoes-novas.md)
 - [S60. SHOPEE 16/12/2026: TEXTOS APROVADOS REPUBLICADOS, VARIAÇÕES DA MEIA E EXCLUSÃO](060-s60-shopee-16-12-textos-aprovados-variacoes-e-exclusao.md)
 - [S61. SHOPEE 16/12/2026: LOTE 1 DE DESCRIÇÕES NOVAS](061-s61-shopee-16-12-lote-1-descricoes-novas.md)
+- [S62. SHOPEE 16/12/2026: LOTE 2 DE DESCRIÇÕES NOVAS E ANÚNCIO REMOVIDO PELA SHOPEE](062-s62-shopee-16-12-lote-2-descricoes-novas.md)

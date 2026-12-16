@@ -4,7 +4,7 @@
 
 **Atualizado em:** 16/12/2026
 
-Textos novos aprovados pelo Rafael em 16/12 ("siga" após o card do lote 1), com as respostas dele: navalhete vem com lâminas; fita Walker tem 2,7 m; gravador 58271851310 tem o mesmo conteúdo (fone, cabo e manual). Títulos, preços e fotos não mudaram. Conferido na Shopee que cada descrição ficou igual ao texto abaixo.
+Textos novos aprovados pelo Rafael em 16/12 ("siga" após o card do lote 1), com as respostas dele: navalhete vem com 2 lâminas; fita Walker tem 2,7 m; gravador 58271851310 tem o mesmo conteúdo (fone, cabo e manual). Títulos, preços e fotos não mudaram. Conferido na Shopee que cada descrição ficou igual ao texto abaixo.
 
 ## Luva de aço anti corte com ajustador
 
@@ -206,7 +206,7 @@ Contornos perfeitos e acabamento de barbearia! Navalhete em aço inox, leve e fi
 
 \- 1 navalhete profissional
 
-\- Lâminas para o navalhete
+\- 2 lâminas
 
 📋 CARACTERÍSTICAS
 
