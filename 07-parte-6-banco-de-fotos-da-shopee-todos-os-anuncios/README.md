@@ -1561,52 +1561,6 @@ https://down-br.img.susercontent.com/file/sg-11134201-825av-muwjp6llhuyt3f</p></
 
 Links de todas as fotos: 1) https://down-br.img.susercontent.com/file/sg-11134201-825av-muwjp6llhuyt3f 2) https://down-br.img.susercontent.com/file/sg-11134201-8257v-muwjp6h7be9wb2 3) https://down-br.img.susercontent.com/file/sg-11134201-82587-muwjp6lo5dl66a 4) https://down-br.img.susercontent.com/file/sg-11134201-8258y-muwjp6lrteyv7f 5) https://down-br.img.susercontent.com/file/sg-11134201-825b6-muwjp74cfqiya7 6) https://down-br.img.susercontent.com/file/sg-11134201-82589-muwjp6ofq4g63c 7) https://down-br.img.susercontent.com/file/sg-11134201-825b3-muwjp7cbatq849 8) https://down-br.img.susercontent.com/file/sg-11134201-8258e-muwjp6mnnmdg7d 9) https://down-br.img.susercontent.com/file/sg-11134201-825ac-muwjp6ls0hdsf4
 
-### SH55. Bolsa Coração Alça Transversal Corrente Felpuda Fofinha Feminina Delicada Festa Bag
-
-**Anúncio 58217778787 – SKU 18697661361 – 9 fotos**
-
-<table>
-<colgroup>
-<col style="width: 20%" />
-<col style="width: 20%" />
-<col style="width: 20%" />
-<col style="width: 20%" />
-<col style="width: 20%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th><p><img src="../fotos/image1468.jpg" style="width:1.1811in;height:1.1811in" /></p>
-<p>Capa (foto 1)<br />
-https://down-br.img.susercontent.com/file/sg-11134201-8258a-msw3i2kzkhe21c</p></th>
-<th><p><img src="../fotos/image1469.jpg" style="width:1.1811in;height:1.1811in" /></p>
-<p>Vermelho<br />
-https://down-br.img.susercontent.com/file/sg-11134201-82584-msw3i41titq8f1</p></th>
-<th><p><img src="../fotos/image1470.jpg" style="width:1.1811in;height:1.1811in" /></p>
-<p>Rosa<br />
-https://down-br.img.susercontent.com/file/sg-11134201-8257t-msw3i4rzp8uhe5</p></th>
-<th><p><img src="../fotos/image1471.jpg" style="width:1.1811in;height:1.1811in" /></p>
-<p>Branco<br />
-https://down-br.img.susercontent.com/file/sg-11134201-8258x-msw3i408jz0m8c</p></th>
-<th><p><img src="../fotos/image1472.jpg" style="width:1.1811in;height:1.1811in" /></p>
-<p>Preto<br />
-https://down-br.img.susercontent.com/file/sg-11134201-8259y-msw3i400wpaea5</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><p><img src="../fotos/image1473.jpg" style="width:1.1811in;height:1.1811in" /></p>
-<p>Rosa Claro<br />
-https://down-br.img.susercontent.com/file/sg-11134201-8258a-msw3i40icl4x30</p></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
-</table>
-
-Links de todas as fotos: 1) https://down-br.img.susercontent.com/file/sg-11134201-8258a-msw3i2kzkhe21c 2) https://down-br.img.susercontent.com/file/sg-11134201-82592-msw3i2us0rnq95 3) https://down-br.img.susercontent.com/file/sg-11134201-8258k-msw3i23ukj5y74 4) https://down-br.img.susercontent.com/file/sg-11134201-8258g-msw3i2mhx6h291 5) https://down-br.img.susercontent.com/file/sg-11134201-825a5-msw3i2d3zdvm3a 6) https://down-br.img.susercontent.com/file/sg-11134201-8258v-msw3i23yfjsy1d 7) https://down-br.img.susercontent.com/file/sg-11134201-8259y-msw3i21lhlhm26 8) https://down-br.img.susercontent.com/file/sg-11134201-825aj-msw3i26e5a1176 9) https://down-br.img.susercontent.com/file/sg-11134201-825al-msw3i24aq2a11d
-
 ### SH56. Bolsa Organizadora Porta Trecos Carro Acessórios P/ Assento Organizador Suporte Tablet Veículo Banco Passageiro
 
 **Anúncio 58271841542 – SKU organizador de carro abençoado – 8 fotos**
