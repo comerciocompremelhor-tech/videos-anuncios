@@ -29,3 +29,4 @@ Observação: não é um produto ortopédico nem substitui orientação profissi
 ## Status 17/12 (noite)
 - Estojo M041 (6 SKUs: AGUA, ROSA, BRANCO, ROXO, PRETO, AZUL): título aprovado aplicado; os 6 aparecem como Publicados. NCM do estojo continua em aberto (não aplicar o NCM da palmilha).
 - Palmilha: título e descrição enviados para revisão; NCM 6406.90.20, categoria e medidas estão em pesquisa-palmilha-17dez.md, marcados "a confirmar".
+- Meias 34 e 100: o Rafael disse que NÃO precisa criar esses anúncios no Magalu (17/12, noite). Não cadastrar.
