@@ -282,3 +282,7 @@ Seu estojo possui espelho integrado, facilitando o manuseio das lentes em qualqu
 
 💬 Estamos à disposição para esclarecer qualquer dúvida antes e depois da compra. Nossa intenção é esclarecer ao máximo para você ficar à vontade e certo do produto.
 
+
+## Trava de geladeira (cadeado) na Shopee: confirmada excluída
+
+- 58221825303 (cadeado de geladeira) e 22599384096 (kit 2): status 0 (excluídos), conferido em 17/12. Pedido do Rafael de 16/12 e de 17/12 (excluir a trava). Nenhuma ação nova foi necessária.
