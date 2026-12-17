@@ -28,6 +28,7 @@ Cada arquivo traz o que foi preenchido no Seller Central para o produto: tipo, c
 - [Torneira monocomando cascata preta fosca](torneira-cascata.md)
 - [Pulseira de pedra obsidiana 8 mm](pulseira-obsidiana.md)
 - [Navalhete profissional com 2 lâminas](navalhete.md)
+- [Par de Luvas Antimordida Manga Longa até o Cotovelo, Couro e PU, 62 cm, para Manejo de Cães, Gatos e Aves, Banho e Tosa, Verde Musgo](luva-antimordida.md)
 
 ## Fora da Amazon (pedido do Rafael, 16/12/2026)
 - Seringa injetora de tempero: excluída de todas as plataformas, não criar.
