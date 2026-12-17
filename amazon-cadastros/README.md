@@ -42,6 +42,7 @@ Cada arquivo traz o que foi preenchido no Seller Central para o produto: tipo, c
 - Clip nasal magnético: Rafael pediu apagar de todas as plataformas, não criar.
 - Rolinho massageador facial inox (Shopee 58216413499): o cabo do produto é gravado "PALAZIUN" (e as caixas também). Anunciar como Genérico daria "uso indevido de marca", o mesmo problema que deixou a conta Em risco em 16/12. Fica fora até a marca Palaziun ser aprovada na Amazon (nota fiscal), como os alicates. Rascunho R00ZEBTMWRHFJMTAG068 com texto, não enviado.
 - Soqueira/placa miofascial inox (Shopee 58271846314, nº53): vem com estojo de feltro marrom estampado "PALAZIUN" (fotos 1, 2, 7). Mesmo risco de "uso indevido de marca" do rolinho; fica fora até a marca Palaziun ser aprovada na Amazon. Não criado (17/12).
+- Suporte de controle e headset (Shopee 58216333595, nº73): feito para controles Xbox/PlayStation; título e fotos mostram controles das marcas e "compatível PS5 e Xbox". Com a conta "Em risco" por uso indevido de marca, fica fora (17/12). Shopee também diz MDF no título e PLA na descrição.
 - Desentupidor de ralo flexível: não existe no estoque (Rafael 16/12 14:42); excluir de todas as plataformas. A Amazon não tinha anúncio; não criar.
 
 ## Não criados por já estarem na Amazon
