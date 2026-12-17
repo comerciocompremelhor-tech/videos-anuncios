@@ -316,4 +316,4 @@ Base: Produtos-Unicos-16dez.xlsx (coleta de 15/12). Texto, fotos e preço de ori
 ## 9. Dados de cadastro informados pelo Rafael (17/12, 23:22 UTC)
 
 - Cachecol de pet (todos os anúncios deste produto): peso 70 g, embalagem 30 x 30 x 4 cm. Não é o cachecol de gatos nem o colar.
-- Regra de preço para os novos anúncios (Rafael, 17/12 23:16 UTC): 5% de lucro líquido acima do preço da Shopee de cada produto.
+- Regra de preço só para o cachecol de pet (Rafael, 17/12 23:16 UTC): 5% de lucro líquido acima do preço da Shopee. Não vale para os outros produtos; a regra dos demais ainda não foi definida.
