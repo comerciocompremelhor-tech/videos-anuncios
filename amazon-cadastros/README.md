@@ -35,6 +35,7 @@ Cada arquivo traz o que foi preenchido no Seller Central para o produto: tipo, c
 - [Pá Grande para Areia de Gato em Aço Inox com Cabo de Madeira e Gancho](pa-areia-grande-madeira.md)
 - [Colar Difusor de Aromas Árvore da Vida](colar-difusor-arvore.md)
 - [Porta Ovos 3 Andares Rolante](porta-ovos-3-andares.md)
+- [Ralo Anti Odor Inox 304](ralo-anti-odor-inox.md)
 
 ## Fora da Amazon (pedido do Rafael, 16/12/2026)
 - Seringa injetora de tempero: excluída de todas as plataformas, não criar.
