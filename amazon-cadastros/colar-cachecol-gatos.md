@@ -10,7 +10,8 @@
 | Marca / ID | Genérico, sem EAN (isenção de GTIN) |
 | SKUs | parent CACHECOL-GATO; CACHECOL-GATO-P, CACHECOL-GATO-M (variação Tamanho) |
 | Preço / estoque | R$ 55,99 (igual ML), 256 por tamanho, FBM, Novo |
-| Embalagem | 20 x 15 x 4 cm, 100 g (ESTIMADO, ML não informa; produto 70 g) |
+| Embalagem | 30 x 30 x 6 cm, 300 g (informado pelo Rafael em 17/12, via coordenador; substitui a estimativa 20x15x4 cm, 100 g) |
+| Pendente | Conflito: o texto publicado diz "70 g" (peso do produto, do ML) e o Rafael informou 300 g. Confirmar qual é o peso do item antes de mexer no texto |
 | Detalhes | não personalizável; público Gatos; modelo CACHECOL-GATO; fabricante Genérico; material Poliéster; cor Azul; 1 unidade; componentes "1 colar cachecol"; uso específico Comportamento; espécie Gato; fechamento Cordão |
 | Fotos | ML 1 (principal), 2, 3, 4, 5, 6, 8. Fora: 7 ("rápida recuperação") |
 | Segurança e conformidade | origem China; garantia 30 dias do fabricante; baterias Não; perigosos Não aplicável; instruções "Ajuste o cordão no pescoço do gato deixando espaço de dois dedos e acompanhe o animal nas primeiras horas de uso"; idade Não; certificação Não aplicável |
