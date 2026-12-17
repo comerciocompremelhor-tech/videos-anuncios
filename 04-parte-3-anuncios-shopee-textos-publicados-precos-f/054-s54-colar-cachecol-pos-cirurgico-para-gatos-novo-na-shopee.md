@@ -19,9 +19,9 @@
 
 **SKU principal:** CACHECOL
 
-**Peso:** 0,07 kg
+**Peso:** 0,3 kg (300 g)
 
-**Embalagem (C x L x A):** 25 x 10 x 6 cm
+**Embalagem (C x L x A):** 30 x 30 x 6 cm
 
 **Dados fiscais na Shopee:** não preenchidos (campo opcional na Shopee). Ver a base de cadastro deste produto no Word.
 
