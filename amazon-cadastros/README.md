@@ -34,6 +34,7 @@ Cada arquivo traz o que foi preenchido no Seller Central para o produto: tipo, c
 - [Organizador de Banco de Carro com Suporte para Tablet, Bolsos Multiuso e Porta-Garrafas, Fixação com Cintas Ajustáveis, 65 x 45 cm, Preto](organizador-banco-carro.md)
 - [Pá Grande para Areia de Gato em Aço Inox com Cabo de Madeira e Gancho](pa-areia-grande-madeira.md)
 - [Colar Difusor de Aromas Árvore da Vida](colar-difusor-arvore.md)
+- [Porta Ovos 3 Andares Rolante](porta-ovos-3-andares.md)
 
 ## Fora da Amazon (pedido do Rafael, 16/12/2026)
 - Seringa injetora de tempero: excluída de todas as plataformas, não criar.
