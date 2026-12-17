@@ -30,6 +30,7 @@ Cada arquivo traz o que foi preenchido no Seller Central para o produto: tipo, c
 - [Navalhete profissional com 2 lâminas](navalhete.md)
 - [Par de Luvas Antimordida Manga Longa até o Cotovelo, Couro e PU, 62 cm, para Manejo de Cães, Gatos e Aves, Banho e Tosa, Verde Musgo](luva-antimordida.md)
 - [Válvula Redutora de Pressão 1/4 Polegada Engate Rápido para Filtro e Purificador de Água, com Travas de Segurança e Base para Fixar na Parede, Branca](valvula-redutora.md)
+- [Mangueira de Jardim Expansível 30 Metros Anti-Torção com Esguicho 10 Jatos, Conectores Engate Rápido, Suporte de Parede e Bolsa, Azul e Preta](mangueira-expansivel-30m.md)
 
 ## Fora da Amazon (pedido do Rafael, 16/12/2026)
 - Seringa injetora de tempero: excluída de todas as plataformas, não criar.
