@@ -317,3 +317,12 @@ Base: Produtos-Unicos-16dez.xlsx (coleta de 15/12). Texto, fotos e preço de ori
 
 - Cachecol de pet (todos os anúncios deste produto): peso 70 g, embalagem 30 x 30 x 4 cm. Não é o cachecol de gatos nem o colar.
 - Regra de preço só para o cachecol de pet (Rafael, 17/12 23:16 UTC): 5% de lucro líquido acima do preço da Shopee. Não vale para os outros produtos; a regra dos demais ainda não foi definida.
+
+## 10. Reativações e andamento (17/12, 23:50 UTC)
+
+- Ralador de pé branco #7731533060: reativado (pedido do Rafael); ativo no ML.
+- Tala de dedo torto azul #4614613889: reativada (pedido do Rafael); ativa no ML.
+- Torneira cascata preta: um único anúncio novo a R$ 231,00 (Rafael, 17/12). Texto aprovado em `anuncios/shopee-textos/novos16/torneira-cascata.txt`, 0,4 kg, 15x40x4 cm, fotos da Shopee 23594992440. Em preparação; só publica com OK do Rafael.
+- Detox e cabo USB: nenhum anúncio no ML (busca "detox", "desintox" e "USB" = 0). Rafael pediu para apagar todos os anúncios e referências deles.
+- Fita de orelha, cinta pós-parto e bico de graxa: Rafael aprovou criar (17/12). Aguardam a regra de preço.
+- Word: atualização pendente (sem acesso ao arquivo pela thread do ML).
