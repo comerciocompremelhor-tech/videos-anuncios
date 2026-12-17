@@ -11,7 +11,9 @@
 | SKUs | parent CACHECOL-GATO; CACHECOL-GATO-P, CACHECOL-GATO-M (variação Tamanho) |
 | Preço / estoque | R$ 55,99 (igual ML), 256 por tamanho, FBM, Novo |
 | Embalagem | 30 x 30 x 6 cm, 300 g (informado pelo Rafael em 17/12, via coordenador; substitui a estimativa 20x15x4 cm, 100 g) |
-| Pendente | Conflito: o texto publicado diz "70 g" (peso do produto, do ML) e o Rafael informou 300 g. Confirmar qual é o peso do item antes de mexer no texto |
+| Estado na Amazon (17/12, 23:25 UTC) | NADA SALVO. P: peso do item 300 g e unidade Gramas preenchidos no formulário, não salvos. Texto ainda com "70 g" em POR QUE ESCOLHER, LEVE E FÁCIL DE LIMPAR (tópico) e CARACTERÍSTICAS (a edição não confirmou). M: nada feito. Embalagem: não feita (30x30x6 cm, 300 g). |
+| Falta | 1) Texto com 70 g → 300 g nos P e M (descrição, tópicos, características). 2) Peso do item 300 g no M e salvar. 3) Embalagem 30x30x6 cm e 300 g nos P e M (Detalhes do produto). 4) Conferir em Amazon após salvar. |
+| Confirmado pelo Rafael | Peso do produto e da embalagem: 300 g ("pode usar 300g", "300g mesmo a embalagem"). Medidas da embalagem: 30x30x6 cm. Os 70 g e 30x30x4 cm são do cachecol de PET, outro produto. |
 | Detalhes | não personalizável; público Gatos; modelo CACHECOL-GATO; fabricante Genérico; material Poliéster; cor Azul; 1 unidade; componentes "1 colar cachecol"; uso específico Comportamento; espécie Gato; fechamento Cordão |
 | Fotos | ML 1 (principal), 2, 3, 4, 5, 6, 8. Fora: 7 ("rápida recuperação") |
 | Segurança e conformidade | origem China; garantia 30 dias do fabricante; baterias Não; perigosos Não aplicável; instruções "Ajuste o cordão no pescoço do gato deixando espaço de dois dedos e acompanhe o animal nas primeiras horas de uso"; idade Não; certificação Não aplicável |
