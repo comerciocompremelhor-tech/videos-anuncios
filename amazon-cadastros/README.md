@@ -32,6 +32,7 @@ Cada arquivo traz o que foi preenchido no Seller Central para o produto: tipo, c
 - [Válvula Redutora de Pressão 1/4 Polegada Engate Rápido para Filtro e Purificador de Água, com Travas de Segurança e Base para Fixar na Parede, Branca](valvula-redutora.md)
 - [Mangueira de Jardim Expansível 30 Metros Anti-Torção com Esguicho 10 Jatos, Conectores Engate Rápido, Suporte de Parede e Bolsa, Azul e Preta](mangueira-expansivel-30m.md)
 - [Organizador de Banco de Carro com Suporte para Tablet, Bolsos Multiuso e Porta-Garrafas, Fixação com Cintas Ajustáveis, 65 x 45 cm, Preto](organizador-banco-carro.md)
+- [Pá Grande para Areia de Gato em Aço Inox com Cabo de Madeira e Gancho](pa-areia-grande-madeira.md)
 
 ## Fora da Amazon (pedido do Rafael, 16/12/2026)
 - Seringa injetora de tempero: excluída de todas as plataformas, não criar.
