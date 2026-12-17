@@ -40,7 +40,7 @@ Os 6 do pedido estão anunciados. Nenhum adesivo detox existe no ML (busca "deto
 
 ### Canguru hipseat: garantia de 7 dias (Rafael 16/12 20:38)
 
-Família #7408199259699664 (MLBU5609154971 e MLBU5656513414): garantia de fábrica 7 dias nas duas variações e texto "Garantia de fábrica de 7 dias" na descrição (16/12 ~23:25 UTC). O outro canguru, "Bolsa Canguru Ergonomica Bebe Nenem Infantil Com Cinto Forte" #4333678276285010 (MLBU5639504087), ficou como estava: perguntado ao Rafael.
+Família #7408199259699664 (MLBU5609154971 e MLBU5656513414): garantia de fábrica 7 dias nas duas variações e texto "Garantia de fábrica de 7 dias" na descrição (16/12 ~23:25 UTC). O outro canguru, "Bolsa Canguru Ergonomica Bebe Nenem Infantil Com Cinto Forte" #4333678276285010 (MLBU5639504087, 4 variações): estava sem garantia; Rafael confirmou 7 dias (17/12 00:12 UTC) e a garantia de fábrica de 7 dias foi aplicada em todas as variações (17/12 ~00:20 UTC). Esse anúncio não tem descrição, então não há texto a ajustar.
 
 ## 1c. Adesivo nasal Respire Bem: refeito com preço por quantidade (16/12)
 
