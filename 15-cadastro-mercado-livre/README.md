@@ -312,3 +312,8 @@ Base: Produtos-Unicos-16dez.xlsx (coleta de 15/12). Texto, fotos e preço de ori
 | MLBU5609639859 | Cuidado da Saúde > Tratamentos para Roncos > Protetores Bucais | Placa Bucal Anti Ronco Bruxismo |
 | MLBU5697938056 | Gatos > Suportes de Reabilitação | Colar Cachecol Protetor De Pescoço Para Gatos |
 | MLBU5628345348 | Higiene Bucal > Limpadores de Língua | Raspador De Língua 100% Cobre Kit 3 Peças |
+
+## 9. Dados de cadastro informados pelo Rafael (17/12, 23:22 UTC)
+
+- Colar cachecol pós-cirúrgico para gatos (todos os anúncios deste produto): peso 70 g, embalagem 30 x 30 x 4 cm.
+- Regra de preço para os novos anúncios (Rafael, 17/12 23:16 UTC): 5% de lucro líquido acima do preço da Shopee de cada produto.
