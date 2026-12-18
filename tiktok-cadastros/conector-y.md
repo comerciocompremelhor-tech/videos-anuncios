@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 |---|---|
-| ID TikTok | (em análise, enviado 16/12/2026) |
+| ID TikTok | 1739172588066932152 |
 | Situação | Em análise |
 | Título | Conector Y de Latão 3/4 para Torneira de Jardim, Divisor de Água 2 Saídas com Registros e Anéis de Vedação |
 | Categoria | Melhorias para o lar > Artigos de jardinagem > Rega e irrigação |
