@@ -176,3 +176,11 @@
 | 08/12    | ML                                        | É à prova d'água? Engrossa o cabelo? Cores? Peso?                          | Resistente à água, não à prova d'água; esconde falhas, não deixa "mais cheio"; 7 cores; usar 40 g; embalagem 6 x 4 x 6 cm. | Rafael                                     | Respondida |
 | 14/12    | ML (anúncio novo SEVICH)                  | Anúncio novo do pó SEVICH 4 g por R\$ 89,99, com resumo antes de publicar? | Ok.                                                                                                                        | Rafael                                     | Respondida |
 
+
+
+## Histórico – Atualização de 18/12/2026
+Versão anterior em `10-.../versoes-anteriores-2026-12-18/`.
+- **Amazon:** produto **descartado** da Amazon por decisão do Rafael (conta em risco). As ofertas ativas (Grisalho e Loiro) foram **encerradas**; as de marca "Palaziun" já estavam removidas por uso indevido de marca. Segue nas outras plataformas.
+- **EAN/GTIN:** continua PENDENTE (não confirmado). Não usar o EAN de outro produto (o único achado na pesquisa foi o da Nadia Tambasco Castanho Escuro 4 g, `7898576399689`, que não foi verificado como sendo este produto).
+- **Marca:** a ficha diz Palaziun, mas o cadastro já apontava SEVICH nos anúncios; confirmar a marca real na embalagem.
+- Detalhe: `10-.../amazon-estado-da-conta-2026-12-18.md`.

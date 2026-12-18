@@ -36,3 +36,12 @@
 </tbody>
 </table>
 
+
+
+## Histórico – Revisão de fotos de 18/12/2026
+
+**Motivo:** reconferência do ML13 a ML21 (especialista-marketplace, 18/12/2026). **Marcação apenas, nada foi alterado aqui nem no marketplace.** A troca de foto é feita no painel. Versão anterior em `10-.../versoes-anteriores-2026-12-18/`.
+
+| Foto | Marcação | Motivo |
+|---|---|---|
+| 2, 6 | conferir | "0% germes" e "0% de infecção" (alegação sem base) |

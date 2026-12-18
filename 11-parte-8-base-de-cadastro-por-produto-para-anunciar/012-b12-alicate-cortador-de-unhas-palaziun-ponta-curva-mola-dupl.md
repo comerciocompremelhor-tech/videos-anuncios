@@ -160,3 +160,7 @@
 |----------|---------------------------|-----------------------------|--------------------------------------------------------------------------------------------|--------------------|------------|
 | 08/12    | ML/Shopee                 | O que vem e como é o corte? | 1 alicate com capinha na ponta; extremamente amolado; corta unha grossa; pode esterilizar. | Rafael             | Respondida |
 
+
+
+## Histórico – Atualização de 18/12/2026 (informação do Rafael)
+O Rafael conferiu e **confirmou** que os anúncios do Mercado Livre `#6430427076` (ML18), `#7855941282` (ML23), `#6634331482` (ML20) e `#5457609017` (ML19) são deste produto: **alicate de unha de cabo preto** (ponta curva, mola dupla). Estão corretos. O ML22 (`#5798823944947026`) **não** é este alicate: é o cortador B13.

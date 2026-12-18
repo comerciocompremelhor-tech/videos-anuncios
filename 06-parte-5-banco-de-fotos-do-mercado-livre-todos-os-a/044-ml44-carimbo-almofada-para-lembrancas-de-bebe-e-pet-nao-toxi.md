@@ -46,3 +46,13 @@
 </tbody>
 </table>
 
+
+
+## Histórico – Revisão de fotos de 18/12/2026
+
+**Motivo:** validação título × descrição × fotos de 18/12/2026. **Marcação apenas, sem alterar nada.** Os números das fotos vêm da conferência automática por miniaturas e devem ser confirmados no painel antes de retirar. Versão anterior em 10-.../versoes-anteriores-2026-12-18/.
+
+| Foto | Marcação | Motivo |
+|---|---|---|
+| 8 | retirar | Texto de outra plataforma: "Compre agora na Shopee" |
+

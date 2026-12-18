@@ -184,3 +184,13 @@
 | \#7863503994       | Órtese Inteligente Para Dedo: Alinhador Ajustável Entorses A                                             | SKU Tala diferenciada abençoada            | \-           | ML172               | B26               |
 | \#8122734578       | Órtese Inteligente Para Dedo: Alinhador Ajustável Entorses Branco P                                      | SKU Tala diferenciada abençoada            | catálogo     | ML172               | B26               |
 
+
+
+## Histórico – Marcado para exclusão em 18/12/2026
+
+**Motivo:** decisão do Rafael: apagar todos os anúncios de envelope de todas as plataformas. **A exclusão ainda não foi feita no painel.** Quando for feita, registrar a data aqui. Lista completa em 10-.../envelopes-para-excluir-2026-12-18.md. Versão anterior deste arquivo em 10-.../versoes-anteriores-2026-12-18/.
+
+Envelopes neste catálogo: #874531663803475 (ML64) e #8069711020 (ML65).
+
+
+**Atualização 18/12/2026:** envelopes excluídos nos painéis (ML, Shopee, TikTok). Detalhe em `10-.../envelopes-para-excluir-2026-12-18.md`. Esta lista é a foto de 14 e 15/12 e não foi reescrita.

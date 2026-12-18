@@ -471,3 +471,13 @@
 
 Capa de cada anúncio do TikTok: os links ficam no arquivo de dados descricoes/dados/tiktok-produtos-15dez.json.
 
+
+
+## Histórico – Marcado para exclusão em 18/12/2026
+
+**Motivo:** decisão do Rafael: apagar todos os anúncios de envelope de todas as plataformas. **A exclusão ainda não foi feita no painel.** Quando for feita, registrar a data aqui. Lista completa em 10-.../envelopes-para-excluir-2026-12-18.md. Versão anterior deste arquivo em 10-.../versoes-anteriores-2026-12-18/.
+
+Envelopes neste catálogo: 1738320537843434936.
+
+
+**Atualização 18/12/2026:** envelopes excluídos nos painéis (ML, Shopee, TikTok). Detalhe em `10-.../envelopes-para-excluir-2026-12-18.md`. Esta lista é a foto de 14 e 15/12 e não foi reescrita.

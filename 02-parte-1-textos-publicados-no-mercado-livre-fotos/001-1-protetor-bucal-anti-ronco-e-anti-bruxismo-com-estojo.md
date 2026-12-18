@@ -113,3 +113,21 @@ Estamos à disposição para esclarecer qualquer dúvida antes e depois da compr
 
 Garantia de fábrica: 30 dias
 
+
+
+## Histórico – Revisão de fotos de 18/12/2026
+
+**Motivo:** validação título × descrição × fotos de 18/12/2026 e decisões do Rafael (Goodsmile e DENTEFELIZ são o mesmo produto; só existe o protetor transparente de silicone semi-rígido, com estojo em cor aleatória). **Marcação apenas: nenhuma foto, título ou texto foi alterado aqui nem no marketplace.** A troca é feita no painel. Versão anterior deste arquivo guardada em 10-.../versoes-anteriores-2026-12-18/.
+
+Legenda: **P** = promessa de resultado (antes/depois, "alinhar dentes", "corrigir respiração"); **G** = garantia, nota fiscal ou prazo sem base nos dados; **A** = promessa para apneia ou sono; **I** = instruções de "alinhador/localizador ortodôntico" (8 a 10 horas), que não descrevem este produto; **O** = produto que não é o enviado (só existe o protetor transparente, 1 peça; estojo em cor aleatória).
+
+| Foto | Marcação | Motivo |
+|---|---|---|
+| 1 | manter | Protetor + estojo, "kit completo" |
+| 2 | retirar | G: "satisfação garantida", "pronta entrega", "envio imediato" |
+| 3 | retirar | P: antes/depois do alinhamento dos dentes |
+| 4 | retirar | P: antes/depois |
+| 5 | retirar | P: "ajustar o alinhamento dental", "corrigir a respiração errada" |
+| 6 | retirar | I: instruções de alinhador ortodôntico, 8 a 10 horas |
+
+Texto da descrição: usa "ajuda a reduzir"; sem mudança. A descrição não cita cor do estojo.

@@ -134,3 +134,7 @@
 |----------|---------------------------|---------------------------------------------|-----------------------------------------------|--------------------|------------|
 | 08/12    | ML                        | As 2 variações são o mesmo produto? ANVISA? | Mesmo produto, só muda o preço; ANVISA "N/A". | Rafael             | Respondida |
 
+
+
+## Histórico – Atualização de 18/12/2026 (informação do Rafael)
+Versão anterior em `10-.../versoes-anteriores-2026-12-18/`. O B2 (DENTEFELIZ, "alinhador") é **o mesmo produto do B1 (Goodsmile)**: protetor transparente de silicone semi-rígido, 1 peça, com estojo (cor aleatória), só transparente, garantia de 30 dias. Ver B1. "Alinhador" aqui é só o nome do anúncio: o produto **não alinha dentes** nem trata apneia.

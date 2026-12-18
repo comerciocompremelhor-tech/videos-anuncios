@@ -46,3 +46,19 @@
 </tbody>
 </table>
 
+
+
+## Histórico – Revisão de fotos de 18/12/2026
+
+**Motivo:** validação título × descrição × fotos de 18/12/2026 e decisões do Rafael (Goodsmile e DENTEFELIZ são o mesmo produto; só existe o protetor transparente de silicone semi-rígido, com estojo em cor aleatória). **Marcação apenas: nenhuma foto, título ou texto foi alterado aqui nem no marketplace.** A troca é feita no painel. Versão anterior deste arquivo guardada em 10-.../versoes-anteriores-2026-12-18/.
+
+Legenda: **P** = promessa de resultado (antes/depois, "alinhar dentes", "corrigir respiração"); **G** = garantia, nota fiscal ou prazo sem base nos dados; **A** = promessa para apneia ou sono; **I** = instruções de "alinhador/localizador ortodôntico" (8 a 10 horas), que não descrevem este produto; **O** = produto que não é o enviado (só existe o protetor transparente, 1 peça; estojo em cor aleatória).
+
+**Correção em 18/12/2026 (decisão do Rafael):** os moldáveis são **produto diferente** dos protetores bucais (B1/B2). Este anúncio não é de protetor transparente de 1 peça e **não segue** a regra do protetor: as fotos de 4 unidades, estojo preto e "moldável em água quente" não são erro de produto. A marcação anterior ("retirar" por ser outro produto) foi cancelada.
+
+O que continua valendo:
+| Item | Marcação | Motivo |
+|---|---|---|
+| Foto 8 | retirar | G: "garantia de qualidade", "compra garantida", "atendimento 24 h" (sem base nos dados) |
+| Cadastro | pendente | Falta ficha própria do moldável e um SKU próprio: hoje a base o trata como DENT, o mesmo SKU do protetor transparente |
+| Texto | conferir | O que o cliente recebe (quantidade, material, instruções) precisa de ficha antes de qualquer mudança |

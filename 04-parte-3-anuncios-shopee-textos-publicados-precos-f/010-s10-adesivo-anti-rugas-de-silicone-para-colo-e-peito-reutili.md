@@ -133,3 +133,14 @@ Sim, 30 dias de garantia de fábrica.
 
 💬 Estamos à disposição para esclarecer qualquer dúvida antes e depois da compra, para que você tenha a melhor experiência no uso e com segurança. Nossa intenção é esclarecer ao máximo para o cliente ficar à vontade e certo do produto, que fará bem para ele. 🤝
 
+
+
+## Histórico – Revisão de fotos de 18/12/2026
+
+**Motivo:** validação título × descrição × fotos de 18/12/2026. **Marcação apenas, sem alterar nada.** Os números das fotos vêm da conferência automática por miniaturas e devem ser confirmados no painel antes de retirar. Versão anterior em 10-.../versoes-anteriores-2026-12-18/.
+
+| Anúncio | Foto | Marcação | Motivo |
+|---|---|---|---|
+| 58216341070 | 6 | retirar | P: "ficou 3 anos mais nova"; mostra uma segunda peça |
+| 58216341070 | 9 | retirar | Banner genérico |
+
