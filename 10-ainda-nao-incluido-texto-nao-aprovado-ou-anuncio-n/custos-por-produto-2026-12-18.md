@@ -20,7 +20,7 @@ Os nomes da tabela Diorgenes nem sempre batem com os nossos produtos. Marcado [C
 | B15 | Kit alicate desencravador | Alicate de unha com desencravador | 29,90 | 48,43 |
 | B17 | Adesivo anti rugas colo/peito | Adesivo silicone anti rugas colo/peito | 20,00 | 34,29 |
 | B18 | Kit anti rugas testa e olhos (3 peças) | Kit adesivo anti rugas rosto/testa (3 pçs) | 19,00 | 32,86 |
-| B24 | Tala polegar ajustável | Tala ortopédica polegar/punho [CONFIRMAR] | 26,00 | 42,86 |
+| B24 | Tala polegar ajustável | Tala ortopédica polegar/punho (confirmado pelo usuário) | 26,00 | 42,86 |
 | B25 | Tala mindinho e anelar | Tala ortopédica mindinho e anelar | 34,90 | 55,57 |
 | B29 | Coador de café aço inox 104 | Filtro de café extra grande aço inox 104 | 34,90 | 55,57 |
 | B31 | Carimbo almofada lembranças | Mini quadro/carimbo recordações | 24,90 | 41,29 |
