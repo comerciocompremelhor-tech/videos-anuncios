@@ -54,10 +54,10 @@ A validação marcou ML16 `#6430375324` como divergente (kit de 3 cortadores). A
 - **Sugestão:** título do B13 ("Cortador de Unhas Profissional Palaziun Aço Inox Abertura Grande para Unhas Grossas com Lixa e Estojo"), depois de confirmar o que vem na caixa.
 
 ## Itens menores (uma ação cada)
-- **Tala para dedo ML160/ML161:** fotos de tala de punho. Trocar fotos ou título "Tala de punho com apoio de polegar". Shopee `58255234090` (tala de dedo, 1 venda) é protegida.
-- **ML162 "tinta capilar" e Amazon pó capilar:** o produto é pó/sombra capilar. Título "Pó Capilar…", e tirar fotos de outras marcas ("Blon Hair", 4 g).
+- **Tala para dedo ML161/ML162 (o ML160 está certo):** fotos de tala de punho. Trocar fotos ou título "Tala de punho com apoio de polegar". Shopee `58255234090` (tala de dedo, 1 venda) é protegida.
+- **ML163 "tinta capilar" e Amazon pó capilar:** o produto é pó/sombra capilar. Título "Pó Capilar…", e tirar fotos de outras marcas ("Blon Hair", 4 g).
 - **Kits anti-rugas ML35, ML4, S10:** deixar só fotos do número de peças do título.
-- **ML17 "e Lixa":** o anúncio não mostra lixa nas fotos; incluir foto da lixa ou tirar "e Lixa".
+- **ML17:** a lixa aparece nas 6 fotos (kit de 3 cortadores + lixa + estojo verde); o ajuste é só o título, que diz "Alicate… Desencravador" para um kit de cortadores.
 - **ML25 espuma "genérico", ML90 espuma Tune600:** fotos específicas de JBL Quantum e modelos genéricos; alinhar título e fotos.
 - **ML1 (5 óculos canudo), ML26 (5 rosa), ML53 (âmbar "mel polido"), ML123 (pinça × estojo de lentes):** ajustar o título ou as fotos ao que se vende.
 - **Banners de outra loja ("Holly Shopping"), "Compre agora na Shopee" na foto 8 do ML44, banners "Produto A":** retirar essas fotos.
@@ -70,3 +70,5 @@ A validação marcou ML16 `#6430375324` como divergente (kit de 3 cortadores). A
 3. Goodsmile (B1) e DENTEFELIZ (B2): mesmo item físico? Quais modelos e cores são enviados?
 4. Vendas dos anúncios do ML (pendência de leitura) para saber quais títulos não podem mudar.
 5. Autoriza mexer só em fotos e descrição dos anúncios protegidos, mantendo os títulos?
+
+> **Aviso (18/12, insights):** no lote 5 da conferência automática (ids 165 a 173, ML13 a ML21) as folhas parecem ter sido lidas deslocadas em uma posição, e alguns números de ML foram trocados. Para qualquer ação, usar o número do anúncio (#). Detalhes em `insights-anuncios-2026-12-18.md`.

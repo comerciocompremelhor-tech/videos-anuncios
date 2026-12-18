@@ -19,10 +19,10 @@ Fotos de alinhador ortodôntico com antes/depois dos dentes; texto vende só ant
 
 ## Atenção – título × fotos
 - ML1/ML4 clip nasal (ML 4 e Shopee 077): foto de 1 clip; kit de 2 não aparece. Shopee S18: foto de cortador de alavanca; título diz "alicate" e "lixa de vidro".
-- ML162 tinta capilar: fotos de pó/sombra capilar (embalagens "Hair Shadow Powder"). Amazon pó capilar 3 g: foto de outra marca ("Blon Hair", 4 g).
-- ML160/ML161 tala para dedo: fotos de tala de punho.
+- ML163 tinta capilar (corrigido de "ML162" em 18/12, ver insights): fotos de pó/sombra capilar (embalagens "Hair Shadow Powder"). Amazon pó capilar 3 g: foto de outra marca ("Blon Hair", 4 g).
+- ML161/ML162 tala para dedo (corrigido de "ML160/ML161"; o ML160 está certo): fotos de tala de punho com apoio de polegar.
 - ML35 kit anti-rugas 4 peças: fotos 4 e 5 são do kit de 3 peças. ML4 kit 3 peças: foto 7 de outro produto (pescoço/colo). Shopee S10: foto 6 com segunda peça. Shopee 110 (pescoço): foto com mais de uma peça.
-- ML17 desencravador "e Lixa": fotos sem lixa. ML23/ML142 pó capilar: embalagem diferente / cores a menos / foto só de cabelo.
+- ~~ML17 "e Lixa": fotos sem lixa~~ **Refutado em 18/12:** as fotos mostram kit de 3 cortadores + lixa + estojo verde; o problema real é o título "Alicate… Desencravador" para um kit de cortadores. ML23/ML142 pó capilar: embalagem diferente / cores a menos / foto só de cabelo.
 - ML25 espuma fone "genérico": fotos específicas JBL Quantum. ML90 espuma Tune600: fotos de modelos genéricos de outro anúncio.
 - ML123 pinça com ventosa: fotos de estojo de lentes com espelho. ML1 (5 óculos): só fotos 1 e 2 mostram vários. ML26 "5 unidades rosa": foto multicolorida.
 - ML53 âmbar "mel polido": fotos 1 a 3 em outras cores. Shopee 120 (âmbar): 2 colares de cores diferentes.
@@ -557,3 +557,5 @@ id | plataforma | arquivo | anúncio | veredito | motivo
 | 311 | ML (banco de fotos) | 159-ml160-tala-ortese-para-dedos...md | Tala Ortese para Dedos Mindinho e Anelar | OK | Tala preta em dois dedos com haste metálica |
 | 320 | ML (banco de fotos) | 168-ml169-trava-seguranca-cadeado-para-geladeira...md | Trava Segurança Cadeado Geladeira Branco | OK | Trava branca com cabo e chave; fixação adesiva, sem furos |
 | 327 | Amazon (banco de fotos) | 004-po-capilar-cores-castanho...md | Pó capilar Castanho, Médio, Loiro e Grisalho | ATENÇÃO | Imagem totalmente em branco; não dá para validar |
+
+> **Aviso (18/12, insights):** no lote 5 da conferência automática (ids 165 a 173, ML13 a ML21) as folhas parecem ter sido lidas deslocadas em uma posição, e alguns números de ML foram trocados. Para qualquer ação, usar o número do anúncio (#). Detalhes em `insights-anuncios-2026-12-18.md`.

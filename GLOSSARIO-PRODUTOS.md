@@ -1,0 +1,23 @@
+# Glossário de produtos: como não confundir (regra do Rafael, 18/12/2026)
+
+Regra geral: título, descrição, fotos, ficha e SKU de um anúncio são do mesmo produto. Para decidir de qual produto é um anúncio, use as palavras abaixo.
+
+## Protetor bucal × moldável
+| Se o anúncio diz… | Produto | Ficha | O que é |
+|---|---|---|---|
+| **"moldável"** (em título, descrição ou fotos) | **Moldável** | ficha e SKU próprios (ainda a criar; não é DENT) | Produto à parte. Ex.: ML33 (`#6979838156992592`) e Shopee `58216337832`, `22795375759`, `58221912675`, `58221867520`, `22799872136`. Fotos de kit de 4 placas, estojo preto e "molde em água quente" são desse produto e **não são erro**. |
+| **"protetor" ou "alinhador"**, **sem** a palavra "moldável" | **Protetor bucal** (B1 Goodsmile = B2 DENTEFELIZ, mesmo produto) | B1/B2, SKU DENT | Protetor transparente, de silicone semi-rígido, 1 peça, com estojo para transporte, guarda e higiene. Estojo em cor aleatória. Só existe transparente. |
+
+- "Alinhador" no nome do anúncio **não** quer dizer produto diferente do protetor: sem "moldável", é o protetor. Mas o protetor **não** alinha dentes nem trata apneia: não prometer isso.
+- Se uma palavra "moldável" aparece junto com "protetor bucal" no título (ex.: "Aparelho Moldável Premium Protetor Bucal"), vale **moldável**.
+- Anúncio protetor com foto, texto ou SKU de moldável (ou o contrário) é incoerente e entra na correção.
+- Quando faltar certeza de qual produto o anúncio vende, perguntar ao Rafael.
+
+## Cortadores de unha Palaziun (cadastros `11-...`)
+- **B12:** alicate cortador, ponta curva, mola dupla, cabo emborrachado preto.
+- **B13:** cortador de abertura grande (FUTURINOX), avulso ou kit com lixa de vidro e tubo kraft.
+- **B14:** kit com 3 cortadores + lixa + estojo de metal verde.
+Cada um tem ficha e SKU próprios; título, fotos e texto de um não servem para outro.
+
+## Como atualizar
+Quando o Rafael esclarecer outra confusão entre produtos, acrescentar uma linha aqui e no `REGRAS-DO-PROJETO.md`.

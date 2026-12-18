@@ -2,6 +2,12 @@
 
 Atualizado em 18/12/2026. Estas regras também ficam no `CLAUDE.md` local; aqui elas acompanham o repositório. Em caso de dúvida entre uma regra e um pedido, perguntar ao Rafael.
 
+## 0. Quem faz o trabalho
+- Qualquer trabalho com anúncios (comparar, validar, propor mudanças) é feito pelo agente `especialista-marketplace` (definido em `.claude/agents/`, na pasta do projeto). Pedido do Rafael em 18/12/2026.
+
+## 0b. Regra de coerência (todos os produtos)
+- Título, descrição, fotos, ficha de cadastro e SKU de um anúncio precisam ser coerentes e do **mesmo produto**: mesmo tipo, quantidade ou kit, variação e conteúdo da embalagem. Vale para todos os anúncios e plataformas (Rafael, 18/12/2026). Produtos parecidos mas diferentes têm ficha e SKU próprios.
+
 ## 1. Alterações em anúncios
 - Nunca editar um arquivo publicado sem pedido explícito do Rafael. Propostas vão em `10-ainda-nao-incluido.../` ou em arquivo `-proposta-AAAA-MM-DD.md`.
 - Antes de mudar um arquivo oficial: guardar a versão anterior (pasta `10-.../versoes-anteriores-AAAA-MM-DD/`) e registrar um "Histórico" no fim do arquivo, com data e motivo.
@@ -25,6 +31,7 @@ Atualizado em 18/12/2026. Estas regras também ficam no `CLAUDE.md` local; aqui 
 
 ## 4. Decisões do Rafael sobre produtos (18/12/2026)
 - **Envelopes:** apagar todos os anúncios de envelope de todas as plataformas. Lista em `10-.../envelopes-para-excluir-2026-12-18.md`. A exclusão no painel ainda precisa ser feita e registrada.
+- **Palavra "moldável" = produto moldável, à parte.** "Protetor" ou "alinhador" sem "moldável" = protetor bucal (B1/B2). Ver `GLOSSARIO-PRODUTOS.md`. O moldável tem ficha e SKU próprios (não DENT); não aplicar a ele as regras do protetor transparente.
 - **Protetor bucal Goodsmile (B1) e DENTEFELIZ (B2) são o mesmo produto:** protetor transparente, de silicone semi-rígido, 1 peça, com estojo para transporte, guarda e higiene.
   - Só existe a cor transparente. Foto de outra cor, de 2 a 4 peças ou de outro modelo está errada.
   - O estojo vai em cor aleatória: nenhum texto promete cor de estojo.

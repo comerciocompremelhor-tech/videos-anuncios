@@ -54,10 +54,11 @@
 
 Legenda: **P** = promessa de resultado (antes/depois, "alinhar dentes", "corrigir respiração"); **G** = garantia, nota fiscal ou prazo sem base nos dados; **A** = promessa para apneia ou sono; **I** = instruções de "alinhador/localizador ortodôntico" (8 a 10 horas), que não descrevem este produto; **O** = produto que não é o enviado (só existe o protetor transparente, 1 peça; estojo em cor aleatória).
 
-**Anúncio inteiro a revisar.** As fotos mostram "kit 4 unidades", protetor moldável com água quente e "alinhador anti bruxismo premium", que não é o protetor transparente semi-rígido de 1 peça. Conferir se este anúncio vende o mesmo produto.
-| Foto | Marcação | Motivo |
+**Correção em 18/12/2026 (decisão do Rafael):** os moldáveis são **produto diferente** dos protetores bucais (B1/B2). Este anúncio não é de protetor transparente de 1 peça e **não segue** a regra do protetor: as fotos de 4 unidades, estojo preto e "moldável em água quente" não são erro de produto. A marcação anterior ("retirar" por ser outro produto) foi cancelada.
+
+O que continua valendo:
+| Item | Marcação | Motivo |
 |---|---|---|
-| 1, 2, 6 | retirar | O: 4 unidades |
-| 4, 5 | retirar | O: produto moldável em água quente |
-| 8 | retirar | G: "garantia de qualidade", "compra garantida", "atendimento 24 h" |
-| 3, 7 | conferir | Estojo preto / protetor transparente |
+| Foto 8 | retirar | G: "garantia de qualidade", "compra garantida", "atendimento 24 h" (sem base nos dados) |
+| Cadastro | pendente | Falta ficha própria do moldável e um SKU próprio: hoje a base o trata como DENT, o mesmo SKU do protetor transparente |
+| Texto | conferir | O que o cliente recebe (quantidade, material, instruções) precisa de ficha antes de qualquer mudança |
