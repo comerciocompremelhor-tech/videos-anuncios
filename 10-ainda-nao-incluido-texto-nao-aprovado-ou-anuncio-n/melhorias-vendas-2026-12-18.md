@@ -291,3 +291,9 @@ Não verificado:
 - Regras oficiais de título, atributos e saúde das plataformas: marcadas como "não confirmado" no `conhecimento/`.
 
 Ponto de conformidade para revisão humana: todos os títulos que mencionam apneia, bruxismo, trombose, rinite, congestão, acne, botox, tratamento, circulação, rejuvenescimento ou "curativo" para espinhas precisam de revisão antes de qualquer mudança.
+
+## Histórico
+
+- 18/12/2026: título do anúncio Shopee 58216341058 (B2, 0 vendas e 0 impressões em 30 dias) alterado para "Protetor Bucal Anti Ronco de Silicone Transparente com Estojo, Tamanho Único Adulto". Motivo: retirar "apneia" (termo de saúde) e "frete imediato"/"kit completo" (sem base), mantendo "anti ronco" por ser o efeito do produto. Aprovado pelo usuário. Aplicado pelo painel da Shopee e confirmado com "Você editou um produto com sucesso".
+- Pendente (resolvido no item seguinte): descrição com "Trata apneia?".
+- 18/12/2026: descrição do anúncio Shopee 58216341058 alterada: a dúvida "Trata apneia?" virou "Ajuda no sono?", com a resposta "O protetor, além de proteger os dentes contra o bruxismo, pode ajudar no sono, pois prioriza a respiração pelas vias nasais." Aprovado pelo usuário. Salvo pelo painel; conferido ao recarregar (a pergunta nova aparece e "apneia" não aparece mais).
