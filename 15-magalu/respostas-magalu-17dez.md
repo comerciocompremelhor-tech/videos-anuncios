@@ -30,3 +30,8 @@ Observação: não é um produto ortopédico nem substitui orientação profissi
 - Estojo M041 (6 SKUs: AGUA, ROSA, BRANCO, ROXO, PRETO, AZUL): título aprovado aplicado; os 6 aparecem como Publicados. NCM do estojo continua em aberto (não aplicar o NCM da palmilha).
 - Palmilha: título e descrição enviados para revisão; NCM 6406.90.20, categoria e medidas estão em pesquisa-palmilha-17dez.md, marcados "a confirmar".
 - Meias 34 e 100: o Rafael disse que NÃO precisa criar esses anúncios no Magalu (17/12, noite). Não cadastrar.
+
+## NCM confirmado pelo Rafael (17/12 23:58 UTC)
+- Palmilha (SKU palmilhaortopedica): NCM 6406.90.20. No Magalu o campo já estava com esse NCM (origem Nacional).
+- Estojo porta lentes M041 (6 SKUs: AGUA, ROSA, BRANCO, ROXO, PRETO, AZUL): NCM 3926.90.90, origem Importado. Salvo em cada SKU, "enviadas para revisão com sucesso".
+- Pó capilar M023: são 7 cores; segue bloqueado por regra de Anvisa, aguardando decisão do Rafael (nada alterado).
