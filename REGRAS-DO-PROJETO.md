@@ -41,7 +41,7 @@ Atualizado em 18/12/2026. Estas regras também ficam no `CLAUDE.md` local; aqui 
   - Só existe a cor transparente. Foto de outra cor, de 2 a 4 peças ou de outro modelo está errada.
   - O estojo vai em cor aleatória: nenhum texto promete cor de estojo.
   - Não é moldável nem "alinhador ortodôntico": não prometer alinhamento dos dentes nem tratamento de apneia.
-- Abertas: o que o ML22 vende (kit cortador + lixa + tubo, ou alicate); o que vem na caixa do kit.
+- ML22 (`#5798823944947026`): vende o cortador de abertura grande com lixa e tubo (B13); fotos e descrição corretas; o título está errado e será trocado após o OK do Rafael. Aberto: o que vem na caixa do kit.
 
 ## 5. Como validar título × descrição × fotos
 - Montar uma imagem-contato por anúncio (fotos numeradas) e comparar com título e descrição. Conferência por miniaturas não confirma marca nem tamanho.

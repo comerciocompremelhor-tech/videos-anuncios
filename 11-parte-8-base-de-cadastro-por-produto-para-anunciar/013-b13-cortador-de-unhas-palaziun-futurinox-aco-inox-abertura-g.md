@@ -146,3 +146,7 @@
 | 10/12    | ML \#4812553717020114                 | Vem lixa e estojo?                     | Não: só o cortador, sem lixa e sem embalagem.                                                                 | Rafael                                      | Respondida   |
 | 08/12    | ML                                    | Medidas, abertura, cabeça giratória?   | \-                                                                                                            | \-                                          | **PENDENTE** |
 
+
+
+## Histórico – Atualização de 18/12/2026 (informação do Rafael)
+- O anúncio ML `#5798823944947026` ("ML22") vende **este produto (B13): cortador de abertura grande com lixa de vidro e tubo kraft**. Fotos e descrição dele estão corretas. O título dele estava errado (do alicate B12) e deve ser trocado. Leitura do painel: 3 visitas, 0 vendas, 490 un. em estoque.

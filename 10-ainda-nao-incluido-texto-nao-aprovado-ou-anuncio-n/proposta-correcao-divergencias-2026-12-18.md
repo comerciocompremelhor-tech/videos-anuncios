@@ -74,3 +74,8 @@ A validação marcou ML16 `#6430375324` como divergente (kit de 3 cortadores). A
 > **Aviso (18/12, insights):** no lote 5 da conferência automática (ids 165 a 173, ML13 a ML21) as folhas parecem ter sido lidas deslocadas em uma posição, e alguns números de ML foram trocados. Para qualquer ação, usar o número do anúncio (#). Detalhes em `insights-anuncios-2026-12-18.md`.
 
 > **Nota (18/12, Rafael, corrigida):** "alicate" e "cortador" **não** são a mesma palavra, mas há produtos parecidos com esses nomes: validar o produto antes de publicar. No ML16 e no ML17 a palavra "alicate" não é, por si só, o erro; o que se confere é se o produto bate com o modelo. No ML17 o problema do título é outro: não diz que é **kit de 3 cortadores com lixa e estojo**. No ML22 o problema continua: o título cita "curvadas / mola dupla" (B12) e as fotos são do B13 (abertura grande, lixa e tubo).
+
+## ML22: resolvido pelo Rafael (18/12/2026)
+- O Rafael confirmou que **o produto e a descrição do ML22 (`#5798823944947026`) estão corretos**: é o cortador de abertura grande com lixa de vidro e tubo (B13). **O título é que está errado** (é o do alicate B12: "curvadas, mola dupla").
+- Dados lidos no painel do ML: item `MLB5434458915`, 2 variações, R$ 100,99, estoque 490 un., **3 visitas e 0 unidades vendidas** no total. Como não há vendas, o título **não é protegido**.
+- Título sugerido (60 caracteres, limite do ML): **"Cortador de Unhas Aço Inox Abertura Grande com Lixa de Vidro"**. Sem "alicate", "curvadas" nem "mola dupla". Ainda **não foi aplicado**: aguarda o OK do Rafael.
