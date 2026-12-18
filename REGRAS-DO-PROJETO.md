@@ -27,7 +27,7 @@ Atualizado em 18/12/2026. Estas regras também ficam no `CLAUDE.md` local; aqui 
 - Sem promessa de cura, tratamento, diagnóstico ou resultado. Preferir "ajuda a" e "pode ajudar".
 - Fotos também contam: retirar "antes/depois", "satisfação garantida", "com garantia", "com nota fiscal", "melhora a apneia/o sono", "ficou 3 anos mais nova" e banners de outra loja ou outra plataforma, quando não houver base nos dados.
 - Sem certificações, garantias, prazos, avaliações, números de vendas ou descontos sem base nos dados.
-- **Garantia: 30 dias** (confirmada pelo Rafael em 18/12/2026, garantia do fornecedor). Pode ser citada como "30 dias" na descrição e nas fotos, **nunca no título**. Qualquer outra garantia ("1 ano", "de fábrica", "compra garantida", "satisfação garantida") não tem base: retirar da foto ou do texto. Se um produto tiver garantia diferente, o Rafael informa.
+- **Garantia: 30 dias** (confirmada pelo Rafael em 18/12/2026, garantia com o fabricante). Pode ser citada como "30 dias" na descrição e nas fotos, **nunca no título**. Qualquer outra garantia ("1 ano", "de fábrica", "compra garantida", "satisfação garantida") não tem base: retirar da foto ou do texto. Se um produto tiver garantia diferente, o Rafael informa.
 - Sem texto copiado de concorrentes.
 - Texto e fotos devem ser do mesmo produto, na mesma quantidade e na mesma variação do título.
 - TikTok não aceita emoji na descrição.
@@ -36,7 +36,7 @@ Atualizado em 18/12/2026. Estas regras também ficam no `CLAUDE.md` local; aqui 
 ## 4. Decisões do Rafael sobre produtos (18/12/2026)
 - **Amazon (estado da conta "Em risco"):** pó capilar descartado da Amazon (ofertas encerradas em 18/12/2026; segue nas outras plataformas). Canguru exige conformidade ABNT NBR 16365 / ASTM F 2236 / EN 13209-2, sem documento fica removido. Palaziun: pedido de aprovação precisa de carta ou NF. Nunca usar EAN de outro produto. Ver `10-.../amazon-estado-da-conta-2026-12-18.md`.
 - **Envelopes:** todos os anúncios de envelope foram excluídos em 18/12/2026 no ML, na Shopee e no TikTok; a Amazon não tinha envelope (verificado). Registro em `10-.../envelopes-para-excluir-2026-12-18.md`. Não criar anúncio de envelope.
-- **Palavra "moldável" = produto moldável, à parte.** "Protetor" ou "alinhador" sem "moldável" = protetor bucal (B1/B2). Ver `GLOSSARIO-PRODUTOS.md`. O moldável tem ficha e SKU próprios (não DENT); não aplicar a ele as regras do protetor transparente.
+- **Só é moldável quando o TÍTULO do anúncio tem a palavra "moldável".** O protetor bucal é de silicone semi-rígido e **não é moldável**; "protetor" ou "alinhador" sem "moldável" no título = protetor bucal (B1/B2). Ver `GLOSSARIO-PRODUTOS.md`. O moldável tem ficha e SKU próprios (não DENT); não aplicar a ele as regras do protetor transparente.
 - **Protetor bucal Goodsmile (B1) e DENTEFELIZ (B2) são o mesmo produto:** protetor transparente, de silicone semi-rígido, 1 peça, com estojo para transporte, guarda e higiene.
   - Só existe a cor transparente. Foto de outra cor, de 2 a 4 peças ou de outro modelo está errada.
   - O estojo vai em cor aleatória: nenhum texto promete cor de estojo.

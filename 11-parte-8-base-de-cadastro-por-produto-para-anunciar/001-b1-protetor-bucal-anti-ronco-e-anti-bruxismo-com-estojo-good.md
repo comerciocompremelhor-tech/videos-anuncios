@@ -169,6 +169,6 @@ Nenhuma dúvida registrada ainda.
 Versão anterior em `10-.../versoes-anteriores-2026-12-18/`. Informações confirmadas pelo Rafael:
 - **B1 (Goodsmile) e B2 (DENTEFELIZ, "alinhador") são o mesmo produto.** "Protetor" ou "alinhador" sem a palavra "moldável" = este produto.
 - **Descrição física:** protetor transparente, de silicone semi-rígido, 1 peça, com estojo para transporte, guarda e higiene. **Só existe na cor transparente.** O estojo vai em **cor aleatória** (não prometer cor de estojo).
-- **Garantia:** 30 dias (do fornecedor). Não usar a garantia no título.
+- **Garantia:** 30 dias (com o fabricante). Não usar a garantia no título.
 - **O que NÃO dizer:** que alinha os dentes, que trata apneia ou que corrige o sono. Texto correto: "ajuda a reduzir o ronco" e "protege os dentes do atrito do bruxismo".
-- **Não é o produto moldável** (anúncios com "moldável" são outro produto, com ficha própria: ver `GLOSSARIO-PRODUTOS.md`).
+- **Não é moldável.** É de silicone semi-rígido. Só é o produto moldável o anúncio com "moldável" no título (ficha própria; ver `GLOSSARIO-PRODUTOS.md`).

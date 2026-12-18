@@ -7,7 +7,7 @@
 ## Fatos gerais (confirmados pelo Rafael, 18/12/2026)
 | Tema | Resposta correta |
 |---|---|
-| Garantia | **30 dias** (do fornecedor). Não existe garantia de 1 ano nem "de fábrica". |
+| Garantia | **30 dias** (com o fabricante). Não existe garantia de 1 ano nem "de fábrica". |
 | Produtos parecidos | Produtos com nomes semelhantes podem ser diferentes. Antes de responder, identificar o modelo exato pelo anúncio e pela ficha (`GLOSSARIO-PRODUTOS.md`). |
 | Envelopes | **Não são mais vendidos.** Anúncios excluídos em 18/12/2026. |
 
@@ -22,7 +22,7 @@
 - **Não confundir com o protetor "moldável"**, que é outro produto.
 
 ## Protetor bucal moldável (outro produto)
-- Anúncios com a palavra "moldável" no título (ex.: ML33; Shopee 58216337832, 22795375759, 58221912675, 58221867520, 22799872136).
+- Só é moldável o anúncio com a palavra "moldável" **no título** (ex.: ML33; Shopee 58216337832, 22795375759, 58221912675, 58221867520). O protetor bucal é de silicone semi-rígido e **não é moldável**: ao cliente do protetor, nunca dizer que se molda.
 - **Ficha ainda em proposta** (`10-.../ficha-moldavel-proposta-2026-12-18.md`): conteúdo do kit, material e instrução de moldagem estão PENDENTES. **Não responder esses pontos até o Rafael confirmar.**
 
 ## Cortadores e alicates de unha (não confundir)

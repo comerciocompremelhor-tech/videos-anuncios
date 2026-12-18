@@ -123,3 +123,5 @@ Li: `REGRAS-DO-PROJETO.md`, `GLOSSARIO-PRODUTOS.md`, `11-.../001-b1-...md` e `RE
 
 ## Histórico
 - 18/12/2026: proposta criada. Motivo: decisão do Rafael de separar o moldável do protetor B1/B2 (ficha e SKU próprios).
+
+> **Correção (18/12/2026, Rafael):** só é moldável o anúncio com "moldável" **no título**. A Shopee `22799872136` ("Protetor Dental de Silicone Ajustável…") **não** é moldável: é protetor (B1/B2), e o SKU DENT dela está correto. A lista de anúncios moldáveis desta ficha fica em 5: ML33 e as Shopee `58216337832`, `22795375759`, `58221912675`, `58221867520`. O protetor não é moldável: qualquer menção a "moldar" na descrição ou nas fotos dele é erro. Garantia: 30 dias com o fabricante.
