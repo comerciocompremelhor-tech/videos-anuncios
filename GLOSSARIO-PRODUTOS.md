@@ -5,7 +5,7 @@ Regra geral: título, descrição, fotos, ficha e SKU de um anúncio são do mes
 ## Protetor bucal × moldável
 | Se o anúncio diz… | Produto | Ficha | O que é |
 |---|---|---|---|
-| **"moldável"** (em título, descrição ou fotos) | **Moldável** | ficha e SKU próprios (ainda a criar; não é DENT) | Produto à parte. Ex.: ML33 (`#6979838156992592`) e Shopee `58216337832`, `22795375759`, `58221912675`, `58221867520`, `22799872136`. Fotos de kit de 4 placas, estojo preto e "molde em água quente" são desse produto e **não são erro**. |
+| **"moldável"** (em título, descrição ou fotos) | **Moldável** | ficha e SKU próprios (ainda a criar; não é DENT) | Produto à parte. Ex.: ML33 (`#6979838156992592`) e Shopee `58216337832`, `22795375759`, `58221912675`, `58221867520`, `22799872136` (este último sem a palavra "moldável" no título, só "ajustável": confirmar com o Rafael). Fotos de kit de 4 placas, estojo preto e "molde em água quente" são desse produto e **não são erro**. |
 | **"protetor" ou "alinhador"**, **sem** a palavra "moldável" | **Protetor bucal** (B1 Goodsmile = B2 DENTEFELIZ, mesmo produto) | B1/B2, SKU DENT | Protetor transparente, de silicone semi-rígido, 1 peça, com estojo para transporte, guarda e higiene. Estojo em cor aleatória. Só existe transparente. |
 
 - "Alinhador" no nome do anúncio **não** quer dizer produto diferente do protetor: sem "moldável", é o protetor. Mas o protetor **não** alinha dentes nem trata apneia: não prometer isso.
