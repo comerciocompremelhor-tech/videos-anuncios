@@ -163,3 +163,14 @@ Sim, 30 dias do fabricante.
 
 💬 Estamos à disposição para esclarecer qualquer dúvida antes e depois da compra. Nossa intenção é esclarecer ao máximo para o cliente ficar à vontade e certo do produto, que fará bem para ele. 🤝
 
+
+
+## Histórico – Revisão de fotos de 18/12/2026
+
+**Motivo:** validação título × descrição × fotos de 18/12/2026. **Marcação apenas, sem alterar nada.** Os números das fotos vêm da conferência automática por miniaturas e devem ser confirmados no painel antes de retirar. Versão anterior em 10-.../versoes-anteriores-2026-12-18/.
+
+| Anúncio | Foto | Marcação | Motivo |
+|---|---|---|---|
+| 58217778805 e 58216333585 | 2 | retirar | G: "garantia de 1 ano" |
+| 58217778805 e 58216333585 | 1, 7 | conferir | Alicates em várias cores (a descrição fala de cabo preto) |
+

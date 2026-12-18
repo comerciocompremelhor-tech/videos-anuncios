@@ -280,3 +280,11 @@
 | 58271840912 | Órtese Inteligente para Dedo: Alinhador Ajustável Entorses Alisador De Dedo Tala                                         | Tala diferenciada abençoada                      | R\$ 64,25               | 0          | SH280               | B26               |
 | 58271852536 | 👃 TALA NASAL RESPIRE BEM 20pc Adesivo Para Ronco e Apneia                                                               | FitaNasal                                        | R\$ 32,27 a R\$ 86,24   | 0          | SH281               | B5                |
 
+
+
+## Histórico – Marcado para exclusão em 18/12/2026
+
+**Motivo:** decisão do Rafael: apagar todos os anúncios de envelope de todas as plataformas. **A exclusão ainda não foi feita no painel.** Quando for feita, registrar a data aqui. Lista completa em 10-.../envelopes-para-excluir-2026-12-18.md. Versão anterior deste arquivo em 10-.../versoes-anteriores-2026-12-18/.
+
+Envelopes neste catálogo: 58272051059, 58224236337 e 58222035516.
+

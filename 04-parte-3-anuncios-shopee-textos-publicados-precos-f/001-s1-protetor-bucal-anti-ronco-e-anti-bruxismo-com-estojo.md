@@ -174,3 +174,52 @@ Sim, 30 dias do fabricante.
 
 💬 Estamos à disposição para esclarecer qualquer dúvida antes e depois da compra. Nossa intenção é esclarecer ao máximo para o cliente ficar à vontade e certo do produto, que fará bem para ele. 🤝
 
+
+
+## Histórico – Revisão de fotos de 18/12/2026
+
+**Motivo:** validação título × descrição × fotos de 18/12/2026 e decisões do Rafael (Goodsmile e DENTEFELIZ são o mesmo produto; só existe o protetor transparente de silicone semi-rígido, com estojo em cor aleatória). **Marcação apenas: nenhuma foto, título ou texto foi alterado aqui nem no marketplace.** A troca é feita no painel. Versão anterior deste arquivo guardada em 10-.../versoes-anteriores-2026-12-18/.
+
+Legenda: **P** = promessa de resultado (antes/depois, "alinhar dentes", "corrigir respiração"); **G** = garantia, nota fiscal ou prazo sem base nos dados; **A** = promessa para apneia ou sono; **I** = instruções de "alinhador/localizador ortodôntico" (8 a 10 horas), que não descrevem este produto; **O** = produto que não é o enviado (só existe o protetor transparente, 1 peça; estojo em cor aleatória).
+
+Títulos não mudam (o anúncio 58255235811 tem 8 vendas e é protegido).
+
+**58255235811 (8 vendas)** – 8 fotos
+| Foto | Marcação | Motivo |
+|---|---|---|
+| 1, 8 | manter | Protetor transparente (a 1 com estojo) |
+| 2 | retirar | G: "satisfação garantida", "pronta entrega", "envio imediato" |
+| 3, 4, 7 | retirar | P: antes/depois dos dentes |
+| 5 | retirar | P: "ajustar o alinhamento dental", "corrigir a respiração errada" |
+| 6 | retirar | I: instruções de alinhador ortodôntico, 8 a 10 horas |
+
+**58216341084** – 9 fotos
+| Foto | Marcação | Motivo |
+|---|---|---|
+| 2 | retirar | G: "com nota fiscal", "com garantia" |
+| 3 | retirar | P: diagrama de alinhamento dental |
+| 5, 8, 9 | retirar | P: antes/depois dos dentes |
+| 1, 7 | retirar | O: 2 a 4 peças de 2 modelos diferentes (o produto é 1 peça transparente) |
+| 4, 6 | manter | Medidas e protetor na mão |
+
+**58216337735** – 6 fotos
+| Foto | Marcação | Motivo |
+|---|---|---|
+| 3 | retirar | I: instruções de "localizador ortodôntico", 8 horas |
+| 4 | retirar | O: protetor azul-turquesa em estojo transparente |
+| 1, 2, 5, 6 | manter | Protetor transparente e medidas |
+
+**22999676213** – 5 fotos
+| Foto | Marcação | Motivo |
+|---|---|---|
+| 3 | retirar | I: instruções de "localizador ortodôntico" |
+| 1, 2, 4, 5 | manter | Protetor transparente e medidas |
+
+**23295174606** – 8 fotos
+| Foto | Marcação | Motivo |
+|---|---|---|
+| 2 | retirar | G: "satisfação garantida" etc. |
+| 3, 4, 7 | retirar | P: antes/depois dos dentes |
+| 5 | retirar | P: diagrama de alinhamento |
+| 6 | retirar | I: instruções de alinhador ortodôntico |
+| 1, 8 | manter | Protetor transparente |

@@ -136,3 +136,14 @@ Sim, 30 dias de garantia de fábrica.
 
 💬 Estamos à disposição para esclarecer qualquer dúvida antes e depois da compra. Nossa intenção é esclarecer ao máximo para o cliente ficar à vontade e certo do produto, que fará bem para ele. 🤝
 
+
+
+## Histórico – Revisão de fotos de 18/12/2026
+
+**Motivo:** validação título × descrição × fotos de 18/12/2026. **Marcação apenas, sem alterar nada.** Os números das fotos vêm da conferência automática por miniaturas e devem ser confirmados no painel antes de retirar. Versão anterior em 10-.../versoes-anteriores-2026-12-18/.
+
+| Anúncio | Foto | Marcação | Motivo |
+|---|---|---|---|
+| 22394868654 (protegido, 8 vendas) | 8, 9 | conferir | Raspador com pontas cilíndricas, modelo diferente das fotos 1 a 6 (pontas em disco) |
+| 58217837020 | 2, 8 | retirar | Banners genéricos ("Produto A", nota 4.9, "melhores da Shopee") |
+
