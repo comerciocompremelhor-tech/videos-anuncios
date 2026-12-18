@@ -26,7 +26,9 @@ O caso 1 da `proposta-correcao-divergencias-2026-12-18.md` (ML65, 19x25 × 40x50
 | Mercado Livre | **Excluídos**: "Excluir anúncios – 3 anúncios foram excluídos" (ML65 `#8069711020` e as 2 variações do ML64 `#874531663803475`, na confirmação do painel). A lista pode demorar a atualizar. ML65 tinha 4 visitas e 0 vendas nos últimos 7 dias; ML64, 1 visita. |
 | Shopee | **Excluídos** `58272051059` e `58224236337` (0 vendas em ambos). O `58222035516` ("Kit Envelopes… Vários Tamanhos") **não foi encontrado** na busca (já não existia). Ativos caíram de 270 para 268. Busca por "envelope" e "envelopes" retorna 0. |
 | TikTok Shop | **Excluído** `1738320537843434936` (0 vendas, 35 visualizações). Busca por "envelope" retorna 0. |
-| Amazon | **Não verificado**: nenhum envelope nas ofertas conhecidas. Conferir no painel. |
+| Amazon | **Verificado em 18/12/2026**: a busca "envelope" no inventário (117 ofertas) retorna 0. Não há envelope a excluir. |
 
 Estoque informado nos painéis, só como registro: ML 2.560 un. (19x25) e 38.746 un. (40x50); Shopee 7,7 mil e 30,7 mil; TikTok 7.680. A exclusão do anúncio não mexe no estoque físico.
 Exclusão não pode ser desfeita nos três painéis.
+
+**Verificação final (18/12/2026):** Mercado Livre, Shopee, TikTok Shop e Amazon retornam 0 anúncios para "envelope". No ML a lista passou de 201 para 199 anúncios.
