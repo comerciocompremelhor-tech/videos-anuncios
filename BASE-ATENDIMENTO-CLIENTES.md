@@ -26,7 +26,7 @@
 - **Ficha ainda em proposta** (`10-.../ficha-moldavel-proposta-2026-12-18.md`): conteúdo do kit, material e instrução de moldagem estão PENDENTES. **Não responder esses pontos até o Rafael confirmar.**
 
 ## Cortadores e alicates de unha (não confundir)
-- **ML22 (`#5798823944947026`):** vende o cortador de abertura grande com lixa de vidro e tubo (B13), confirmado pelo Rafael. Não é o alicate de ponta curva.
+- **ML22 (`#5798823944947026`):** vende o cortador de abertura grande com lixa de vidro e tubo (B13), confirmado pelo Rafael; título corrigido em 18/12/2026. Não é o alicate de ponta curva.
 - B12: alicate de ponta curva, mola dupla, **cabo preto**. Anúncios ML confirmados pelo Rafael (18/12/2026): `#6430427076`, `#7855941282`, `#6634331482`, `#5457609017`.
 - B13: cortador de abertura grande (unhas grossas), avulso ou com lixa de vidro e tubo.
 - B14: kit com 3 cortadores + lixa + estojo de metal verde.

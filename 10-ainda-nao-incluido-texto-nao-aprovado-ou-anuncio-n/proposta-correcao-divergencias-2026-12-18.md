@@ -79,3 +79,5 @@ A validação marcou ML16 `#6430375324` como divergente (kit de 3 cortadores). A
 - O Rafael confirmou que **o produto e a descrição do ML22 (`#5798823944947026`) estão corretos**: é o cortador de abertura grande com lixa de vidro e tubo (B13). **O título é que está errado** (é o do alicate B12: "curvadas, mola dupla").
 - Dados lidos no painel do ML: item `MLB5434458915`, 2 variações, R$ 100,99, estoque 490 un., **3 visitas e 0 unidades vendidas** no total. Como não há vendas, o título **não é protegido**.
 - Título sugerido (60 caracteres, limite do ML): **"Cortador de Unhas Aço Inox Abertura Grande com Lixa de Vidro"**. Sem "alicate", "curvadas" nem "mola dupla". Ainda **não foi aplicado**: aguarda o OK do Rafael.
+
+**Aplicado em 18/12/2026 (autorizado pelo Rafael):** o título do ML22 (`#5798823944947026`, item `MLB5434458915`) foi trocado no painel do Mercado Livre. De "Alicate Profissional Para Corte De Unhas Curvadas Com Mola D" para **"Cortador De Unhas Aço Inox Abertura Grande Com Lixa De Vidro"** (o ML capitaliza as palavras). Conferido na lista de anúncios. Fotos, descrição, preço (R$ 100,99) e estoque (490 un.) não foram alterados.
