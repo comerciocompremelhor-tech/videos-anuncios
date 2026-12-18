@@ -10,7 +10,7 @@ Confirmado pelo usuário em 18/12 abrindo os links.
 | 58255931601 | Tala De Dedo Torto, Fraturas, Dor, Lesão, Ajustável | R$ 45,00 | Tala de dedo torto (mesmo produto acima) | Confirmado pelo usuário |
 
 **Pendências:**
-- A "tala de dedo torto" não está entre os 43 produtos da lista. Decidir se entra como novo produto, com ficha própria, ou se fica fora.
+- A "tala de dedo torto" é a "Tala ortopédica ajustável dedos" da Diorgenes (confirmado pelo usuário). Falta definir o modelo: 001 (R$ 12,90) ou 002 (R$ 15,00). Não está entre os 43 produtos da lista: decidir se entra como novo produto.
 - Custo da B24 (tala polegar): R$ 26,00, confirmado pelo usuário (Diorgenes "Tala ortopédica polegar/punho" é a tala polegar).
 - Nenhum custo foi definido para a tala de dedo torto (possível correspondência na Diorgenes: "Tala ortopédica ajustável dedos 001" a R$ 12,90 ou "dedos 002" a R$ 15,00, sem confirmação).
 - Nada foi alterado nos anúncios.
