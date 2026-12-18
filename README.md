@@ -382,5 +382,7 @@ Conteúdo do arquivo Word "Descrição de Produtos com fotos", organizado por pa
   - [Par de luvas antimordida](14-parte-10-videos-dos-anuncios/032-par-de-luvas-antimordida.md)
 
 
+## [Cadastros na Amazon (respostas dos formulários)](amazon-cadastros/README.md)
+
 ## Cadastro no Mercado Livre: cópias da Shopee (16/12/2026)
   - [Dispenser de bebidas Bar Butler 6 garrafas (catálogo #8170571918 e fora do catálogo #5716258139)](15-cadastro-mercado-livre/copias-shopee/bar-butler-dispenser.md)
