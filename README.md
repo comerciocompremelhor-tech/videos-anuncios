@@ -101,6 +101,12 @@ Conteúdo do arquivo Word "Descrição de Produtos com fotos", organizado por pa
   - [S54. COLAR CACHECOL PÓS-CIRÚRGICO PARA GATOS (NOVO NA SHOPEE)](04-parte-3-anuncios-shopee-textos-publicados-precos-f/054-s54-colar-cachecol-pos-cirurgico-para-gatos-novo-na-shopee.md)
   - [S55. TALA DE ALUMÍNIO PARA DEDO](04-parte-3-anuncios-shopee-textos-publicados-precos-f/055-s55-tala-de-aluminio-para-dedo.md)
   - [S56. MEIA DE COMPRESSÃO 7/8 – AGORA COM TAMANHOS P, M, G E GG (atualiza a S50)](04-parte-3-anuncios-shopee-textos-publicados-precos-f/056-s56-meia-de-compressao-7-8-agora-com-tamanhos-p-m-g-e-gg-atu.md)
+  - [S57. COLAR CONE ELIZABETANO MACIO PARA GATOS E CÃES (NOVO NA SHOPEE)](04-parte-3-anuncios-shopee-textos-publicados-precos-f/057-s57-colar-cone-elizabetano-macio-para-gatos-e-caes-novo-na-shopee.md)
+  - [S58. SHOPEE 16/12/2026: EXCLUSÕES E CORREÇÃO DE CATEGORIAS](04-parte-3-anuncios-shopee-textos-publicados-precos-f/058-s58-shopee-16-12-exclusoes-e-correcao-de-categorias.md)
+  - [S59. SHOPEE 16/12/2026: DESCRIÇÕES NOVAS (anúncios com categoria corrigida)](04-parte-3-anuncios-shopee-textos-publicados-precos-f/059-s59-shopee-16-12-descricoes-novas.md)
+  - [S60. SHOPEE 16/12/2026: TEXTOS APROVADOS REPUBLICADOS, VARIAÇÕES DA MEIA E EXCLUSÃO](04-parte-3-anuncios-shopee-textos-publicados-precos-f/060-s60-shopee-16-12-textos-aprovados-variacoes-e-exclusao.md)
+  - [S61. SHOPEE 16/12/2026: LOTE 1 DE DESCRIÇÕES NOVAS](04-parte-3-anuncios-shopee-textos-publicados-precos-f/061-s61-shopee-16-12-lote-1-descricoes-novas.md)
+  - [S62. SHOPEE 16/12/2026: LOTE 2 DE DESCRIÇÕES NOVAS E ANÚNCIO REMOVIDO PELA SHOPEE](04-parte-3-anuncios-shopee-textos-publicados-precos-f/062-s62-shopee-16-12-lote-2-descricoes-novas.md)
 
 ## [Parte 4 – Anúncios TikTok Shop (textos publicados + preços + fotos)](05-parte-4-anuncios-tiktok-shop-textos-publicados-pre/README.md)
   - [T1. Kit espuma para fone (Tune600/T500/T510BT/T450)](05-parte-4-anuncios-tiktok-shop-textos-publicados-pre/001-t1-kit-espuma-para-fone-tune600-t500-t510bt-t450.md)
