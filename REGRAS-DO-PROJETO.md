@@ -31,6 +31,7 @@ Atualizado em 18/12/2026. Estas regras também ficam no `CLAUDE.md` local; aqui 
 - Fatos que só o Rafael tem entram como pergunta, nunca como suposição.
 
 ## 4. Decisões do Rafael sobre produtos (18/12/2026)
+- **Amazon (estado da conta "Em risco"):** pó capilar descartado da Amazon (ofertas encerradas em 18/12/2026; segue nas outras plataformas). Canguru exige conformidade ABNT NBR 16365 / ASTM F 2236 / EN 13209-2, sem documento fica removido. Palaziun: pedido de aprovação precisa de carta ou NF. Nunca usar EAN de outro produto. Ver `10-.../amazon-estado-da-conta-2026-12-18.md`.
 - **Envelopes:** todos os anúncios de envelope foram excluídos em 18/12/2026 no ML, na Shopee e no TikTok; a Amazon não tinha envelope (verificado). Registro em `10-.../envelopes-para-excluir-2026-12-18.md`. Não criar anúncio de envelope.
 - **Palavra "moldável" = produto moldável, à parte.** "Protetor" ou "alinhador" sem "moldável" = protetor bucal (B1/B2). Ver `GLOSSARIO-PRODUTOS.md`. O moldável tem ficha e SKU próprios (não DENT); não aplicar a ele as regras do protetor transparente.
 - **Protetor bucal Goodsmile (B1) e DENTEFELIZ (B2) são o mesmo produto:** protetor transparente, de silicone semi-rígido, 1 peça, com estojo para transporte, guarda e higiene.
