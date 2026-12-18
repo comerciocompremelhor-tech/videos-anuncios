@@ -31,7 +31,7 @@ Atualizado em 18/12/2026. Estas regras também ficam no `CLAUDE.md` local; aqui 
 - Fatos que só o Rafael tem entram como pergunta, nunca como suposição.
 
 ## 4. Decisões do Rafael sobre produtos (18/12/2026)
-- **Envelopes:** apagar todos os anúncios de envelope de todas as plataformas. Lista em `10-.../envelopes-para-excluir-2026-12-18.md`. A exclusão no painel ainda precisa ser feita e registrada.
+- **Envelopes:** todos os anúncios de envelope foram excluídos em 18/12/2026 no ML, na Shopee e no TikTok (Amazon: conferir). Registro em `10-.../envelopes-para-excluir-2026-12-18.md`. Não criar anúncio de envelope.
 - **Palavra "moldável" = produto moldável, à parte.** "Protetor" ou "alinhador" sem "moldável" = protetor bucal (B1/B2). Ver `GLOSSARIO-PRODUTOS.md`. O moldável tem ficha e SKU próprios (não DENT); não aplicar a ele as regras do protetor transparente.
 - **Protetor bucal Goodsmile (B1) e DENTEFELIZ (B2) são o mesmo produto:** protetor transparente, de silicone semi-rígido, 1 peça, com estojo para transporte, guarda e higiene.
   - Só existe a cor transparente. Foto de outra cor, de 2 a 4 peças ou de outro modelo está errada.

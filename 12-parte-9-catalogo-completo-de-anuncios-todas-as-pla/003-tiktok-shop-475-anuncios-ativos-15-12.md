@@ -479,3 +479,5 @@ Capa de cada anúncio do TikTok: os links ficam no arquivo de dados descricoes/d
 
 Envelopes neste catálogo: 1738320537843434936.
 
+
+**Atualização 18/12/2026:** envelopes excluídos nos painéis (ML, Shopee, TikTok). Detalhe em `10-.../envelopes-para-excluir-2026-12-18.md`. Esta lista é a foto de 14 e 15/12 e não foi reescrita.

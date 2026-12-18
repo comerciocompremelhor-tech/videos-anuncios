@@ -41,3 +41,5 @@
 
 **Motivo:** decisão do Rafael: apagar todos os anúncios de envelope de todas as plataformas. **A exclusão ainda não foi feita no painel.** Quando for feita, registrar a data aqui. Lista completa em 10-.../envelopes-para-excluir-2026-12-18.md. Versão anterior deste arquivo em 10-.../versoes-anteriores-2026-12-18/.
 
+
+**Atualização 18/12/2026:** anúncio excluído no painel do Mercado Livre (ver `10-.../envelopes-para-excluir-2026-12-18.md`).

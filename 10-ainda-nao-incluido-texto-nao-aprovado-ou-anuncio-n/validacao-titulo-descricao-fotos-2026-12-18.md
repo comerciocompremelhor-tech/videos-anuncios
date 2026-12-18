@@ -559,3 +559,5 @@ id | plataforma | arquivo | anúncio | veredito | motivo
 | 327 | Amazon (banco de fotos) | 004-po-capilar-cores-castanho...md | Pó capilar Castanho, Médio, Loiro e Grisalho | ATENÇÃO | Imagem totalmente em branco; não dá para validar |
 
 > **Aviso (18/12, insights):** no lote 5 da conferência automática (ids 165 a 173, ML13 a ML21) as folhas parecem ter sido lidas deslocadas em uma posição, e alguns números de ML foram trocados. Para qualquer ação, usar o número do anúncio (#). Detalhes em `insights-anuncios-2026-12-18.md`.
+
+> **Nota (18/12, Rafael):** "alicate" e "cortador" são o mesmo termo. Por isso, a palavra "alicate" no título do ML16 e do ML17 não é erro. No ML17 o problema do título é outro: não diz que é **kit de 3 cortadores com lixa e estojo**. No ML22 o problema continua: o título cita "curvadas / mola dupla" (B12) e as fotos são do B13 (abertura grande, lixa e tubo).

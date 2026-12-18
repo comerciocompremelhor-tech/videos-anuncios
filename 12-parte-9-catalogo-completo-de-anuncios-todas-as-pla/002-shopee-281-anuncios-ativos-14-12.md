@@ -288,3 +288,5 @@
 
 Envelopes neste catálogo: 58272051059, 58224236337 e 58222035516.
 
+
+**Atualização 18/12/2026:** envelopes excluídos nos painéis (ML, Shopee, TikTok). Detalhe em `10-.../envelopes-para-excluir-2026-12-18.md`. Esta lista é a foto de 14 e 15/12 e não foi reescrita.
