@@ -223,3 +223,11 @@ Foto 7: https://down-br.img.susercontent.com/file/br-11134207-820ly-mwptmv8gzny8
 
 **Descrição:** igual à do anúncio anterior deste grupo.
 
+
+## Histórico – Retirada de foto no painel (18/12/2026)
+
+**Motivo:** o Rafael aprovou retirar as fotos que prometem resultado ou comparam (regra de conformidade: sem promessa de cura ou tratamento). Versão anterior deste arquivo em 10-.../versoes-anteriores-2026-12-18/.
+
+- **Anúncio 58255235811 (8 vendas, título protegido, não alterado):** a galeria no ar tinha 7 fotos, iguais às descritas neste arquivo. Foi retirada a **foto 6**, diagrama "ajustar a posição do dente / corrigir a respiração errada / ajustar o alinhamento dental". Salvo no painel da Shopee e conferido ao recarregar: **6 fotos**. Nenhum outro campo foi alterado.
+- A galeria no ar deste anúncio é a do S39, não a do S1 (que tem antes/depois e "satisfação garantida").
+- Os outros anúncios (58216341084, 23295174606, 58216337735, 22999676213, 58216341058) ainda não foram conferidos no painel. Regra do Rafael: nenhum anúncio fica com poucas fotos; só retirar se sobrarem pelo menos 5 ou 6, ou depois de subir fotos novas.
