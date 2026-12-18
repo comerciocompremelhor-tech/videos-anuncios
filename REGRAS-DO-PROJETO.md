@@ -2,6 +2,9 @@
 
 Atualizado em 18/12/2026. Estas regras também ficam no `CLAUDE.md` local; aqui elas acompanham o repositório. Em caso de dúvida entre uma regra e um pedido, perguntar ao Rafael.
 
+## 00. Para que serve este repositório
+- É a base de dados de produtos e anúncios e também a base para **responder aos clientes**. Todo fato confirmado de produto vai para a ficha (`11-...`) e para `BASE-ATENDIMENTO-CLIENTES.md`, com fonte e data. Não inventar: o que não está na base, perguntar ao Rafael.
+
 ## 0. Quem faz o trabalho
 - Qualquer trabalho com anúncios (comparar, validar, propor mudanças) é feito pelo agente `especialista-marketplace` (definido em `.claude/agents/`, na pasta do projeto). Pedido do Rafael em 18/12/2026.
 

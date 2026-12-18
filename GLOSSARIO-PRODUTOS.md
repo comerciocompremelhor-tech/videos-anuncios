@@ -22,6 +22,7 @@ Cada um tem ficha e SKU próprios; título, fotos e texto de um não servem para
 ## Como atualizar
 Quando o Rafael esclarecer outra confusão entre produtos, acrescentar uma linha aqui e no `REGRAS-DO-PROJETO.md`.
 
-## Sinônimos (Rafael, 18/12/2026)
-- **"Alicate" e "cortador" (de unha) são a mesma palavra para o mesmo tipo de produto.** Título com "alicate" ou "cortador" não é erro por causa da palavra.
-- Os modelos se distinguem pelas **características**, não pelo nome: B12 = ponta curva, mola dupla, cabo preto; B13 = abertura grande (unhas grossas), avulso ou com lixa de vidro e tubo; B14 = kit de 3 cortadores + lixa + estojo de metal verde. Título que cita característica de um modelo (ex.: "curvadas, mola dupla") com fotos de outro (abertura grande) continua incoerente.
+## "Alicate" e "cortador" (Rafael, 18/12/2026, corrigido)
+- **"Alicate" e "cortador" NÃO são a mesma palavra**, mas existem produtos **parecidos** vendidos com esses nomes. O nome sozinho não diz qual é o produto.
+- **Antes de publicar** qualquer anúncio de alicate ou cortador, **validar** o produto real: título, descrição, fotos, ficha e SKU de acordo com um dos modelos abaixo.
+- Os modelos se distinguem pelas **características**: B12 = ponta curva, mola dupla, cabo preto; B13 = abertura grande (unhas grossas), avulso ou com lixa de vidro e tubo; B14 = kit de 3 cortadores + lixa + estojo de metal verde. Título que cita característica de um modelo (ex.: "curvadas, mola dupla") com fotos de outro (abertura grande) é incoerente.
