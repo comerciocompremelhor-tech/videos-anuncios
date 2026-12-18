@@ -1,5 +1,7 @@
 # Precisão e insights sobre os anúncios – 18/12/2026
 
+> **Correções posteriores (18/12/2026, decisões do Rafael):** (1) os anúncios com "moldável" são **produto diferente** dos protetores bucais; as menções nesta análise de que "moldável / 4 placas" contradiz a decisão do protetor ficam **sem efeito**. O que sobra é só a mistura de SKU (moldável usando DENT). Ver `GLOSSARIO-PRODUTOS.md`. (2) A pergunta 1 ao Rafael (o que o ML33 entrega) está respondida: é o moldável. (3) Os números de ML e de folha do lote 5 (ML13 a ML21) estão sendo reconferidos; usar sempre o número do anúncio (#).
+
 **Status:** análise somente leitura. Nenhum arquivo existente foi editado e nada foi alterado em marketplace. Autor: agente `especialista-marketplace`.
 
 ## Resumo (5 linhas)
