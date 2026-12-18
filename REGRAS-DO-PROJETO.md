@@ -24,7 +24,7 @@ Atualizado em 18/12/2026. Estas regras também ficam no `CLAUDE.md` local; aqui 
 - Sem promessa de cura, tratamento, diagnóstico ou resultado. Preferir "ajuda a" e "pode ajudar".
 - Fotos também contam: retirar "antes/depois", "satisfação garantida", "com garantia", "com nota fiscal", "melhora a apneia/o sono", "ficou 3 anos mais nova" e banners de outra loja ou outra plataforma, quando não houver base nos dados.
 - Sem certificações, garantias, prazos, avaliações, números de vendas ou descontos sem base nos dados.
-- **Garantia: 30 dias** (confirmada pelo Rafael em 18/12/2026, garantia do fornecedor). Pode ser citada como "30 dias". Qualquer outra garantia ("1 ano", "de fábrica", "compra garantida", "satisfação garantida") não tem base: retirar da foto ou do texto. Se um produto tiver garantia diferente, o Rafael informa.
+- **Garantia: 30 dias** (confirmada pelo Rafael em 18/12/2026, garantia do fornecedor). Pode ser citada como "30 dias" na descrição e nas fotos, **nunca no título**. Qualquer outra garantia ("1 ano", "de fábrica", "compra garantida", "satisfação garantida") não tem base: retirar da foto ou do texto. Se um produto tiver garantia diferente, o Rafael informa.
 - Sem texto copiado de concorrentes.
 - Texto e fotos devem ser do mesmo produto, na mesma quantidade e na mesma variação do título.
 - TikTok não aceita emoji na descrição.
