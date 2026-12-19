@@ -53,3 +53,7 @@ O Rafael confirmou: "Despachamos o pedido assim que chega, emitimos nota fiscal 
 ### Registro das alterações (fotos, Shopee)
 - 58216341070: foto 9 (banner "COMPRA 100% SEGURA") retirada, 9 para 8 fotos. Salvo em 18/12/2026.
 - 58217778805: foto 2 ("Garantia de 1 ano, com nota fiscal, envio imediato") retirada, 7 para 6 fotos. Salvo em 18/12/2026. Observação: a foto de capa e o título deste anúncio ainda dizem "Envio imediato / Entrega imediata" (título não alterado).
+- 58216333585: foto 2 ("Garantia de 1 ano, com nota fiscal, envio imediato") retirada, 7 para 6 fotos. Salvo em 18/12/2026 ("Você editou um produto com sucesso"). Capa e título ainda dizem "Envio imediato / Frete rápido" (título não alterado).
+- 58217837020: fotos 2 ("100% cobre, com nota fiscal, pronta entrega, envio imediato, com garantia") e 8 (banner "Produto A", nota 4,9, "melhores da Shopee") retiradas, 8 para 6 fotos. Salvo em 18/12/2026.
+- 23299671657: fotos 7 ("alta qualidade, com nota fiscal, pronta entrega, envio imediato, com garantia") e 8 (banner "Holly Shopping") retiradas, 8 para 6 fotos. Salvo em 18/12/2026.
+- **Shopee concluída (linhas 4 a 8 da Parte B).** Faltam os anúncios do Mercado Livre (linhas 1 a 3, 9, 10, 17 e extras). Observação: no painel da Shopee o botão "Atualizar" costuma precisar de 2 cliques para salvar; conferir se voltou à lista ou mostrou "Você editou um produto com sucesso".
