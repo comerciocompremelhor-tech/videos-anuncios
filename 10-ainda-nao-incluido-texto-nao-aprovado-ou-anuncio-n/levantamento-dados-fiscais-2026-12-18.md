@@ -319,3 +319,8 @@ Pedido enviado pelo Chrome do Rafael ao ChatGPT (conta do Rafael), só com nome 
 CFOP indicado: 5102 (venda dentro do estado) e 6108 (interestadual a consumidor final não contribuinte); 6102 se o comprador for contribuinte. Unidade: UN.
 
 **Pendências desta consulta:** UF da empresa; confirmar CSOSN 102 ou 500 de cada produto pela nota de compra (se há ICMS-ST retido); decidir NCM do patch (B22) e do protetor bucal (B1/B2) antes de preencher; nada foi preenchido em painel ainda.
+
+## Respostas do Rafael, parte 2 (18/12/2026) e formulário fiscal do ML
+- UF: São Paulo. CSOSN: 102. Não é preciso nova consulta ao ChatGPT para o adesivo (B22) e o protetor (B1/B2): usar o NCM das fichas e marcar "validar".
+- **Formulário do ML** (aberto só para leitura, a partir de uma venda; nada foi salvo): fica em "Cadastro de dados fiscais do produto" (por venda/anúncio), primeiro pergunta "apenas um produto" ou "kit/combo". Campos: Código (SKU), EAN/GTIN, Custo unitário (opcional), Nome do produto na NF-e, Peso líquido, Peso bruto, Unidade de medida comercial, NCM, CEST, Tipo de origem, Origem, Chave da FCI (opcional), Ex. da TIPI (opcional), CSOSN do ICMS (já vem 102), Código de Benefício Fiscal. Não há campo de PIS/COFINS no formulário.
+- Dados que a base **não tem** e o formulário pede: peso líquido e peso bruto de quase todos os produtos, EAN/GTIN. O ML diz que o peso só aparece nas notas do Full.
