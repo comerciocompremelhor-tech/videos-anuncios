@@ -172,3 +172,10 @@ Versão anterior em `10-.../versoes-anteriores-2026-12-18/`. Informações confi
 - **Garantia:** 30 dias (com o fabricante). Não usar a garantia no título.
 - **O que NÃO dizer:** que alinha os dentes, que trata apneia ou que corrige o sono. Texto correto: "ajuda a reduzir o ronco" e "protege os dentes do atrito do bruxismo".
 - **Não é moldável.** É de silicone semi-rígido. Só é o produto moldável o anúncio com "moldável" no título (ficha própria; ver `GLOSSARIO-PRODUTOS.md`).
+
+
+## Histórico – Dados fiscais (18/12/2026)
+
+**Motivo:** o Rafael respondeu as perguntas fiscais em 18/12/2026 e pediu para registrar nas fichas. **Regime:** MEI (Simples Nacional). **UF:** São Paulo. **Origem fiscal:** 2 (estrangeira, adquirida no mercado interno). **CSOSN:** 102 (Rafael). **CFOP:** 5102 (venda em SP) e 6108 (fora de SP, consumidor final). **Unidade:** UN. **Validação:** feita pelo ChatGPT em 18/12/2026, **sem contador**; não é parecer de contador. Nada foi preenchido em painel ainda. Versão anterior desta ficha em 10-.../versoes-anteriores-2026-12-18/.
+
+- **NCM:** 3926.90.90 (da ficha; o ChatGPT **não classificou**: "a confirmar"). **VALIDAR** (pode ser dispositivo odontológico/médico). **CEST:** não determinado. **ANVISA:** pode exigir regularização como dispositivo médico; verificar. **Embalagem de envio (ML):** 13 x 5 x 17 cm, 0,07 kg (a mesma do B2, mesmo produto).

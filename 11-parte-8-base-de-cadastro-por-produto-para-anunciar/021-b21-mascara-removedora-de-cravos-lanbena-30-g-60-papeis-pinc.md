@@ -163,3 +163,10 @@
 | 14/12    | Amazon                    | Aprovação da marca Lanbena | Pedido aberto; falta nota fiscal de compra de 10+ unidades.                                                | \-                     | **PENDENTE** |
 | 07/12    | ML                        | Tipo de pele? O que vem?   | Todo tipo de pele, só cravos; todas as versões vêm com máscara 30 g + 60 papéis + pincel.                  | Rafael                 | Respondida   |
 
+
+
+## Histórico – Dados fiscais (18/12/2026)
+
+**Motivo:** o Rafael respondeu as perguntas fiscais em 18/12/2026 e pediu para registrar nas fichas. **Regime:** MEI (Simples Nacional). **UF:** São Paulo. **Origem fiscal:** 2 (estrangeira, adquirida no mercado interno). **CSOSN:** 102 (Rafael). **CFOP:** 5102 (venda em SP) e 6108 (fora de SP, consumidor final). **Unidade:** UN. **Validação:** feita pelo ChatGPT em 18/12/2026, **sem contador**; não é parecer de contador. Nada foi preenchido em painel ainda. Versão anterior desta ficha em 10-.../versoes-anteriores-2026-12-18/.
+
+- **NCM:** 3304.99.90 (confere). **CEST:** 20.015.00 (ChatGPT, certeza média). **PIS/COFINS:** CST 04 (monofásico) se o NCM se confirmar. **ANVISA:** regularização como cosmético; verificar.

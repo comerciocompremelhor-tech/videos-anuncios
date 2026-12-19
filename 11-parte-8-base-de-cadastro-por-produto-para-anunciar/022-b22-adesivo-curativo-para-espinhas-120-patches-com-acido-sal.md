@@ -126,3 +126,10 @@
 |----------|---------------------------|----------------|---------------------------------------------------|--------------------|------------------------------------------|
 | 14/12    | Amazon                    | Número ANVISA? | Anunciar sem; informar depois se for obrigatório. | Rafael             | **Pendente – avisar se for obrigatório** |
 
+
+
+## Histórico – Dados fiscais (18/12/2026)
+
+**Motivo:** o Rafael respondeu as perguntas fiscais em 18/12/2026 e pediu para registrar nas fichas. **Regime:** MEI (Simples Nacional). **UF:** São Paulo. **Origem fiscal:** 2 (estrangeira, adquirida no mercado interno). **CSOSN:** 102 (Rafael). **CFOP:** 5102 (venda em SP) e 6108 (fora de SP, consumidor final). **Unidade:** UN. **Validação:** feita pelo ChatGPT em 18/12/2026, **sem contador**; não é parecer de contador. Nada foi preenchido em painel ainda. Versão anterior desta ficha em 10-.../versoes-anteriores-2026-12-18/.
+
+- **NCM:** 3005.10.90 (da ficha). O ChatGPT indicou 3005.10.10 ou 3005.10.90 com **certeza baixa a média**. **VALIDAR.** **CEST:** 13.010.00 / 13.010.01 (ChatGPT, incerto). **PIS/COFINS:** 49 (ou 04 se 3005.10.10). **ANVISA:** pode ser dispositivo médico; verificar.

@@ -151,3 +151,10 @@
 ## Histórico – Atualização de 18/12/2026 (informação do Rafael)
 - O anúncio ML `#5798823944947026` ("ML22") vende **este produto (B13): cortador de abertura grande com lixa de vidro e tubo kraft**. Fotos e descrição dele estão corretas. O título dele estava errado (do alicate B12) e deve ser trocado. Leitura do painel: 3 visitas, 0 vendas, 490 un. em estoque.
 - **Título do ML22 corrigido em 18/12/2026** (autorizado pelo Rafael): "Cortador De Unhas Aço Inox Abertura Grande Com Lixa De Vidro".
+
+
+## Histórico – Dados fiscais (18/12/2026)
+
+**Motivo:** o Rafael respondeu as perguntas fiscais em 18/12/2026 e pediu para registrar nas fichas. **Regime:** MEI (Simples Nacional). **UF:** São Paulo. **Origem fiscal:** 2 (estrangeira, adquirida no mercado interno). **CSOSN:** 102 (Rafael). **CFOP:** 5102 (venda em SP) e 6108 (fora de SP, consumidor final). **Unidade:** UN. **Validação:** feita pelo ChatGPT em 18/12/2026, **sem contador**; não é parecer de contador. Nada foi preenchido em painel ainda. Versão anterior desta ficha em 10-.../versoes-anteriores-2026-12-18/.
+
+- **NCM:** 8214.20.00 (confere com o ChatGPT). **CEST:** 20.055.00. **CSOSN:** 102. **PIS/COFINS:** CST 49. **Embalagem de envio (painel do ML22, 18/12/2026):** 8 x 1 x 1 cm, 0,03 kg. **SKU no ML22:** "alicate" (incoerente com o produto: é cortador; avaliar trocar).

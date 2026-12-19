@@ -138,3 +138,10 @@
 
 ## Histórico – Atualização de 18/12/2026 (informação do Rafael)
 Versão anterior em `10-.../versoes-anteriores-2026-12-18/`. O B2 (DENTEFELIZ, "alinhador") é **o mesmo produto do B1 (Goodsmile)**: protetor transparente de silicone semi-rígido, 1 peça, com estojo (cor aleatória), só transparente, garantia de 30 dias. Ver B1. "Alinhador" aqui é só o nome do anúncio: o produto **não alinha dentes** nem trata apneia.
+
+
+## Histórico – Dados fiscais (18/12/2026)
+
+**Motivo:** o Rafael respondeu as perguntas fiscais em 18/12/2026 e pediu para registrar nas fichas. **Regime:** MEI (Simples Nacional). **UF:** São Paulo. **Origem fiscal:** 2 (estrangeira, adquirida no mercado interno). **CSOSN:** 102 (Rafael). **CFOP:** 5102 (venda em SP) e 6108 (fora de SP, consumidor final). **Unidade:** UN. **Validação:** feita pelo ChatGPT em 18/12/2026, **sem contador**; não é parecer de contador. Nada foi preenchido em painel ainda. Versão anterior desta ficha em 10-.../versoes-anteriores-2026-12-18/.
+
+- **NCM:** 3926.90.90 (da ficha; ChatGPT **não classificou**). **VALIDAR.** **CEST:** não determinado. **ANVISA:** verificar. **Embalagem de envio:** 13 x 5 x 17 cm, 0,07 kg (usado no anúncio #8117839280). B1 e B2 são o mesmo produto.

@@ -184,3 +184,10 @@ Versão anterior em `10-.../versoes-anteriores-2026-12-18/`.
 - **EAN/GTIN:** continua PENDENTE (não confirmado). Não usar o EAN de outro produto (o único achado na pesquisa foi o da Nadia Tambasco Castanho Escuro 4 g, `7898576399689`, que não foi verificado como sendo este produto).
 - **Marca:** a ficha diz Palaziun, mas o cadastro já apontava SEVICH nos anúncios; confirmar a marca real na embalagem.
 - Detalhe: `10-.../amazon-estado-da-conta-2026-12-18.md`.
+
+
+## Histórico – Dados fiscais (18/12/2026)
+
+**Motivo:** o Rafael respondeu as perguntas fiscais em 18/12/2026 e pediu para registrar nas fichas. **Regime:** MEI (Simples Nacional). **UF:** São Paulo. **Origem fiscal:** 2 (estrangeira, adquirida no mercado interno). **CSOSN:** 102 (Rafael). **CFOP:** 5102 (venda em SP) e 6108 (fora de SP, consumidor final). **Unidade:** UN. **Validação:** feita pelo ChatGPT em 18/12/2026, **sem contador**; não é parecer de contador. Nada foi preenchido em painel ainda. Versão anterior desta ficha em 10-.../versoes-anteriores-2026-12-18/.
+
+- **NCM:** 3304.91.00 (confere). **CEST:** 20.013.00 (ChatGPT). **PIS/COFINS:** CST 04 (monofásico). **ANVISA:** regularização como cosmético; verificar. Marca real (Palaziun ou Sevich) ainda não confirmada.
