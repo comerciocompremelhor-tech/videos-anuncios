@@ -95,3 +95,16 @@ Ficha criada em 19/12/2026 a partir do anúncio ML42 (Mercado Livre #40774718605
 
 ## Histórico
 - 19/12/2026: ficha criada a partir do anúncio ML42 (título trocado no Mercado Livre por pedido do Rafael) e do catálogo de anúncios de 14/12 e 15/12. Nenhum dado de produto foi inventado.
+
+## Dados confirmados pelo Rafael (19/12/2026)
+- **Medida do produto:** 12 x 12 x 8 cm
+- **Peso do produto:** 150 g
+- **Quantidade de peças na embalagem:** 1
+- **Cores:** as que estiverem disponíveis como opção na plataforma (o Rafael não listou as cores)
+- **Idade indicada:** acima de 12 anos
+- **Origem:** nacional
+- **Direito de troca:** 7 dias, conforme a lei de troca para compra online. **Não é garantia.** A garantia do projeto continua sendo 30 dias com o fabricante. [CONFIRMAR com o Rafael como o texto deve aparecer nos anúncios]
+- Observação: a medida do produto (12 x 12 x 8 cm) é diferente da embalagem de envio (18 x 16 x 5 cm), que continua registrada à parte.
+
+## Histórico
+- 19/12/2026: dados do produto confirmados pelo Rafael (medida, peso, peças, idade, origem, direito de troca de 7 dias).
