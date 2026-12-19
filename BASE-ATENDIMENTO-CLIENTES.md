@@ -46,3 +46,10 @@
 ## Como esta base é atualizada
 - Fato novo do Rafael: gravar aqui, na ficha do produto (`11-...`) e, se for regra, em `REGRAS-DO-PROJETO.md`, com data.
 - Mudança em arquivo oficial: guardar a versão anterior e registrar "Histórico" (ver `REGRAS-DO-PROJETO.md`).
+
+## Envio, nota fiscal e qualidade (decisão do Rafael, 18/12/2026)
+- **Envio:** "Despachamos o pedido assim que chega." Sem prazo em número (dias ou horas) nos textos.
+- **Nota fiscal:** "Emitimos nota fiscal porque as plataformas exigem." Vale para as vendas.
+- **Qualidade:** "Garantimos a qualidade dos nossos produtos."
+- **Garantia:** 30 dias com o fabricante (continua valendo; nunca no título).
+- Efeito nos textos: "nota fiscal" e "despachamos assim que chega" **podem** aparecer na descrição. "Garantia de 1 ano" e "garantia de fábrica" continuam errados. Atenção: no painel do ML há anúncios marcados "sem dados fiscais"; conferir antes de prometer nota fiscal em cada anúncio.

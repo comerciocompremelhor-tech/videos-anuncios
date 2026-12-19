@@ -46,3 +46,10 @@ Nada executado neste arquivo. Registrar abaixo cada alteração feita no painel 
 
 ### Registro das alterações
 (vazio)
+
+### Atualização 18/12/2026 (informação do Rafael)
+O Rafael confirmou: "Despachamos o pedido assim que chega, emitimos nota fiscal porque as plataformas exigem e garantimos a qualidade dos nossos produtos." Portanto os grupos A2 e A3 **não precisam retirar** "nota fiscal" nem o envio: o texto novo pode ser "30 dias de garantia com o fabricante. Despachamos o pedido assim que chega e emitimos nota fiscal." (sem "imediato" nem prazo em número). A pergunta S-D (TikTok) fica respondida: nota fiscal vale; "certificado de autenticidade" (T2) continua sem documento.
+
+### Registro das alterações (fotos, Shopee)
+- 58216341070: foto 9 (banner "COMPRA 100% SEGURA") retirada, 9 para 8 fotos. Salvo em 18/12/2026.
+- 58217778805: foto 2 ("Garantia de 1 ano, com nota fiscal, envio imediato") retirada, 7 para 6 fotos. Salvo em 18/12/2026. Observação: a foto de capa e o título deste anúncio ainda dizem "Envio imediato / Entrega imediata" (título não alterado).
