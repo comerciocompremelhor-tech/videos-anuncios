@@ -56,3 +56,12 @@ Atualizado em 18/12/2026. Estas regras também ficam no `CLAUDE.md` local; aqui 
 - **Preencher os dados fiscais de todos os produtos** (nos painéis, começando pelo Mercado Livre, onde 188 anúncios aparecem como "sem dados fiscais") **e atualizar o GitHub** com o que foi preenchido, por produto e por plataforma.
 - Antes de começar: listar os campos fiscais exigidos (NCM, origem, CFOP, CSOSN/CST, unidade etc.), levantar quais já existem na base (fichas B1 a B44, planilhas `Catalogo_Zirvano.xlsx` e `Precificação1.xlsx`) e pedir ao Rafael o que faltar. Não inventar NCM nem tributação: dado fiscal sem fonte vai como pendência.
 - Registrar no GitHub cada produto preenchido (campo, valor, fonte, data) e as pendências.
+
+### Dados fiscais: respostas do Rafael (18/12/2026)
+- **Regime tributário:** MEI (Simples Nacional; compatível com CSOSN 102 sugerido nas fichas).
+- **CNPJ:** 65.062.571/0001-04 (confere com o início "65.062.5..." exibido no painel do ML).
+- **Contador:** não há. Quem confirma NCM e tributação é o **ChatGPT** (decisão do Rafael). Registrar sempre "validado pelo ChatGPT, sem contador" e manter os itens de maior risco (saúde/ortopédicos e possível ICMS-ST) marcados "validar".
+- **Notas de compra:** o Rafael tem, mas **não trazem NCM**.
+- **Origem:** os produtos são importados, comprados no mercado interno (Brasil): origem fiscal **2** (estrangeira, adquirida no mercado interno).
+- **Silicone anti-rugas (B17 a B20, B35, B36):** seguir o NCM das fichas do GitHub (**3919.90.90**), não o da aba NCM da planilha (3926.90.90).
+- Pendentes: UF da empresa (para ICMS-ST de B12 a B16 e B32), EAN/GTIN, peso e medidas, país de origem real de cada produto, lista dos 188 anúncios do ML sem dados fiscais.

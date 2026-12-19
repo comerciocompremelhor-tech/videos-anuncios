@@ -300,3 +300,6 @@ Registro no GitHub depois de preencher: para cada produto e plataforma, anotar c
 ## Histórico
 
 - 18/12/2026: arquivo criado a partir do levantamento de dados fiscais (fichas 11-, CSV da parte 9, arquivos de 10-, 13-, tiktok-cadastros, e planilhas da área de trabalho). Motivo: Rafael definiu como próximo trabalho preencher os dados fiscais e atualizar o GitHub. Nenhum outro arquivo foi alterado; nenhum dado foi inventado ou preenchido em painel.
+
+## Respostas do Rafael (18/12/2026)
+1. Regime: MEI. 2. Quem confirma NCM: ChatGPT (não há contador). 3. CNPJ 65.062.571/0001-04. 4. Tem as notas de compra, mas elas não trazem NCM. 5. Origem: importados, comprados no Brasil (origem 2). 6. Silicone anti-rugas: seguir as fichas do GitHub (3919.90.90). Perguntas 7 a 13 seguem em aberto (UF, EAN, saúde/ANVISA, kits, origem por produto, 349 sem ficha).
