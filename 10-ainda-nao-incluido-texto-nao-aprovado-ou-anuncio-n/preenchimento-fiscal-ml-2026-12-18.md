@@ -697,3 +697,14 @@ Legenda: Grupo = A1, A2, B-PROT, B-ADES, B-SAUDE, B-ST, B-IA ou C-...; Situaçã
 
 - 18/12/2026: arquivo criado. Motivo: o Rafael pediu levantar os dados e produtos para o preenchimento das informações fiscais no ML. Ligação de cada linha da planilha `Dados_Fiscais-2026_12_19.xlsx` (cópia lida; original em Downloads intacto) às fichas B1 a B44, perfil fiscal por ficha e pendências. Somente leitura do repositório; este é o único arquivo criado. Nenhum dado foi inventado, nenhuma planilha foi alterada e nada foi preenchido ou enviado ao ML.
 - Não consegui verificar: os erros que o ML apontaria (só aparecem após o envio), se as 15 linhas já preenchidas foram aceitas, a unidade do peso na planilha, e a origem dos preenchimentos anteriores.
+
+## Histórico – Grupo A preenchido na cópia da planilha (19/12/2026)
+
+Por pedido do Rafael ("vai"), o grupo A foi preenchido numa CÓPIA da planilha do ML. **Nada foi enviado ao Mercado Livre.** O original em Downloads (`Dados_Fiscais-2026_12_19.xlsx`) não foi alterado. Versão anterior deste arquivo: `versoes-anteriores-2026-12-18/preenchimento-fiscal-ml-2026-12-18-versao-anterior.md`.
+
+- Arquivo preenchido: `planilha-fiscal-ml-grupoA-preenchida-2026-12-19.xlsx`. Registro linha a linha: `planilha-fiscal-ml-grupoA-registro-2026-12-19.csv`.
+- Linhas preenchidas: 118 (as vazias do grupo A). Colunas escritas: K (Importado adquirido no Brasil), L (origem 2), M (NCM), O (CEST, em 78 linhas), R (descrição NF-e), S (UN), U (peso bruto, em 48 linhas: B13 0,030; B19 0,200; B23 0,040; B35 0,160), W (CSOSN 102).
+- Peso líquido (T), EAN (J) e demais colunas: vazios, porque a base não tem o dado.
+- Nas 32 linhas com ligação incerta à ficha (B17 x B36: 11 linhas; B37: 20 linhas; B20: linha 108) usei descrição genérica e não coloquei peso.
+- Conferência após salvar: só as colunas acima mudaram; as 15 linhas que já estavam preenchidas não foram tocadas.
+- Pendente: aprovação do Rafael para enviar ao ML (upload permitido uma vez por download); decisões sobre protetor (B1/B2), B40 e luva B42; grupo B depois de nova consulta ao ChatGPT.
