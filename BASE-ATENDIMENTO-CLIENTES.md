@@ -10,6 +10,9 @@
 | Garantia | **30 dias** (com o fabricante). Não existe garantia de 1 ano nem "de fábrica". |
 | Produtos parecidos | Produtos com nomes semelhantes podem ser diferentes. Antes de responder, identificar o modelo exato pelo anúncio e pela ficha (`GLOSSARIO-PRODUTOS.md`). |
 | Envelopes | **Não são mais vendidos.** Anúncios excluídos em 18/12/2026. |
+| Nota fiscal | **Todos os produtos saem com nota fiscal.** As plataformas exigem. (informado pelo Rafael, 18/12/2026) |
+| Despacho | **Despachamos assim que o pedido chega.** Não usar a palavra "imediato" sem prazo em dias. (informado pelo Rafael, 18/12/2026) |
+| Garantia de qualidade | Não usar. A única garantia é de 30 dias (com o fabricante). |
 
 ## Protetor bucal (fichas B1 Goodsmile e B2 DENTEFELIZ: mesmo produto)
 - É um protetor **transparente**, de **silicone semi-rígido**, **1 peça**, com **estojo** para transporte, guarda e higiene.
