@@ -62,3 +62,7 @@ Garantia: 30 dias de fábrica em todos os produtos. Regras gerais: sem "Apneia" 
 
 ## Histórico
 - 19/12/2026: incluída a ficha B45 (brinquedo sensorial Estrela Feliz, anúncio ML42). Nenhuma ficha anterior foi alterada.
+- [B46. Protetor bucal moldável, kit com 4 unidades e estojo (ML33)](046-b46-protetor-bucal-moldavel-kit-4-unidades-com-estojo.md)
+
+## Histórico
+- 19/12/2026: incluída a ficha B46 (protetor bucal moldável, anúncio ML33). Nenhuma ficha anterior foi substituída. Versão anterior: `10-.../versoes-anteriores-2026-12-18/11-README-versao-anterior-2026-12-19-b46.md`.
