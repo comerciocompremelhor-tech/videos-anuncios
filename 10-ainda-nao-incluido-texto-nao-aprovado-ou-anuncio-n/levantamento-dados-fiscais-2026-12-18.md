@@ -303,3 +303,19 @@ Registro no GitHub depois de preencher: para cada produto e plataforma, anotar c
 
 ## Respostas do Rafael (18/12/2026)
 1. Regime: MEI. 2. Quem confirma NCM: ChatGPT (não há contador). 3. CNPJ 65.062.571/0001-04. 4. Tem as notas de compra, mas elas não trazem NCM. 5. Origem: importados, comprados no Brasil (origem 2). 6. Silicone anti-rugas: seguir as fichas do GitHub (3919.90.90). Perguntas 7 a 13 seguem em aberto (UF, EAN, saúde/ANVISA, kits, origem por produto, 349 sem ficha).
+
+## Consulta ao ChatGPT, Fase 1 (18/12/2026)
+Pedido enviado pelo Chrome do Rafael ao ChatGPT (conta do Rafael), só com nome e descrição dos produtos (sem CNPJ). **Premissas que o próprio ChatGPT assumiu: empresa em São Paulo (SP), venda a consumidor final.** A UF real não foi informada: confirmar com o Rafael. Resposta lida parcialmente (a tela ainda gerava o fim). **Validação pelo ChatGPT, sem contador.** Alertas do próprio ChatGPT: NCM, CEST e ICMS-ST são coisas diferentes; usar CSOSN 500 só se a nota de compra mostrar ICMS-ST já retido (senão 102).
+
+| Produto (código) | NCM | CEST | CSOSN | PIS/COFINS | Certeza / observação |
+|---|---|---|---|---|---|
+| Creme removedor de cravos Lanbena (B21) | 3304.99.90 | 20.015.00 | 102 (500 se ST retido na compra) | CST 04 (monofásico, se confirmado o NCM) | NCM igual à ficha. Regularização ANVISA como cosmético a verificar |
+| Pó de sombra capilar (B23) | 3304.91.00 | 20.013.00 | 102 (500 se ST retido) | CST 04 (monofásico) | NCM igual à ficha |
+| Patch de espinhas com ácido salicílico (B22) | 3005.10.10 (ou 3005.10.90) | 13.010.00 / 13.010.01 | 102 | 49 (ou 04 se 3005.10.10) | **Divergência com a ficha (3005.10.90). Certeza baixa a média**; verificar se é dispositivo médico (ANVISA) |
+| Alicate cortador de unha (B12) | 8214.20.00 | 20.055.00 | 102 ou 500 | 49 | NCM igual à ficha; sem ANVISA |
+| Cortador de unhas grande com lixa (B13) | 8214.20.00 | 20.055.00 | 102 ou 500 | 49 | NCM igual à ficha |
+| Protetor bucal de silicone (B1/B2) | **a confirmar** (a ficha tem 3926.90.90) | não determinado | 102 | 49 | ChatGPT não classificou; pode exigir regularização como dispositivo médico |
+
+CFOP indicado: 5102 (venda dentro do estado) e 6108 (interestadual a consumidor final não contribuinte); 6102 se o comprador for contribuinte. Unidade: UN.
+
+**Pendências desta consulta:** UF da empresa; confirmar CSOSN 102 ou 500 de cada produto pela nota de compra (se há ICMS-ST retido); decidir NCM do patch (B22) e do protetor bucal (B1/B2) antes de preencher; nada foi preenchido em painel ainda.
