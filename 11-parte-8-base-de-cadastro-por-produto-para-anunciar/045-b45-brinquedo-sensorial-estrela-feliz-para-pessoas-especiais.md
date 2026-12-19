@@ -108,3 +108,6 @@ Ficha criada em 19/12/2026 a partir do anúncio ML42 (Mercado Livre #40774718605
 
 ## Histórico
 - 19/12/2026: dados do produto confirmados pelo Rafael (medida, peso, peças, idade, origem, direito de troca de 7 dias).
+
+## Exceção de garantia (Rafael, 19/12/2026)
+- **Este produto tem somente 7 dias** (troca, conforme a lei para compra online). **Não tem a garantia de 30 dias com o fabricante** que vale para os outros produtos. Nos anúncios deste produto, não citar 30 dias.
