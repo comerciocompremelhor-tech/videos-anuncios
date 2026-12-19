@@ -58,3 +58,7 @@ Garantia: 30 dias de fábrica em todos os produtos. Regras gerais: sem "Apneia" 
 - [B41. Kit 20 óculos canudo de festa](041-b41-kit-20-oculos-canudo-de-festa.md)
 - [B42. Luva anti corte com fios de aço + luva de algodão](042-b42-luva-anti-corte-com-fios-de-aco-luva-de-algodao.md)
 - [B43. Bico esguicho de mangueira (cobre/dourado), jato regulável](043-b43-bico-esguicho-de-mangueira-cobre-dourado-jato-regulavel.md)
+- [B45. Brinquedo sensorial Estrela Feliz (relevo de bolinhas, "para pessoas especiais")](045-b45-brinquedo-sensorial-estrela-feliz-para-pessoas-especiais.md)
+
+## Histórico
+- 19/12/2026: incluída a ficha B45 (brinquedo sensorial Estrela Feliz, anúncio ML42). Nenhuma ficha anterior foi alterada.

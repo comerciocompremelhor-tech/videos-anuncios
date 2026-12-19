@@ -66,3 +66,8 @@ Atualizado em 18/12/2026. Estas regras também ficam no `CLAUDE.md` local; aqui 
 - **Silicone anti-rugas (B17 a B20, B35, B36):** seguir o NCM das fichas do GitHub (**3919.90.90**), não o da aba NCM da planilha (3926.90.90).
 - Pendentes: UF da empresa (para ICMS-ST de B12 a B16 e B32), EAN/GTIN, peso e medidas, país de origem real de cada produto, lista dos 188 anúncios do ML sem dados fiscais.
 - **UF da empresa:** São Paulo (SP) (Rafael, 18/12/2026). CFOP 5102 (dentro de SP) e 6108 (fora de SP, consumidor final). **CSOSN 102** como padrão (Rafael). Para o adesivo de espinhas e o protetor bucal usar o NCM já existente nas fichas (3005.10.90 e 3926.90.90), marcados "validar".
+
+## Regra de descrição e medidas entre plataformas (Rafael, 19/12/2026)
+- As descrições de um mesmo produto podem ser diferentes em cada plataforma (cada loja tem sua estratégia).
+- As **medidas, o peso, o material, as cores e a quantidade de peças** têm que ser iguais em todas as plataformas. Se um dado mudar, muda em todas.
+- Medida e peso de **embalagem de envio** não são medida do produto: registrar em campo separado.

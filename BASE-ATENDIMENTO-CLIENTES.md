@@ -53,3 +53,14 @@
 - **Qualidade:** "Garantimos a qualidade dos nossos produtos."
 - **Garantia:** 30 dias com o fabricante (continua valendo; nunca no título).
 - Efeito nos textos: "nota fiscal" e "despachamos assim que chega" **podem** aparecer na descrição. "Garantia de 1 ano" e "garantia de fábrica" continuam errados. Atenção: no painel do ML há anúncios marcados "sem dados fiscais"; conferir antes de prometer nota fiscal em cada anúncio.
+
+## Brinquedo sensorial Estrela Feliz (ficha B45, 19/12/2026)
+- **Nome de atendimento:** brinquedo sensorial Estrela Feliz, com relevo de bolinhas. Anúncio Mercado Livre: "Para Pessoas Especiais" (sem termos de saúde).
+- **O que é:** brinquedo de manuseio, para apertar e explorar a textura em momentos de lazer. Não tem função médica nem terapêutica. (proposta de texto, aguardando aprovação do Rafael)
+- **Medidas e peso do brinquedo:** ainda não confirmados. Os valores que aparecem nos anúncios (18 x 16 x 5 cm e 0,15 kg) são da **embalagem de envio**. Não informar como medida do produto até o Rafael confirmar.
+- **Garantia:** 30 dias com o fabricante, a confirmar para este produto.
+- **Perguntas em aberto:** material, idade indicada, peças pequenas, origem, quantidade de peças e cores. Se o cliente perguntar, dizer que vai verificar.
+- Fonte: anúncio ML42 (painel, 19/12/2026) e catálogo de anúncios (14/12 e 15/12/2026). Ficha: `11-.../045-b45-...md`.
+
+## Histórico
+- 19/12/2026: incluída a seção do brinquedo sensorial Estrela Feliz (B45). Versão anterior: `10-.../versoes-anteriores-2026-12-18/BASE-ATENDIMENTO-CLIENTES-versao-anterior-2026-12-19.md`.
