@@ -51,3 +51,8 @@ Atualizado em 18/12/2026. Estas regras também ficam no `CLAUDE.md` local; aqui 
 ## 6. Mapa rápido
 - `02`: textos publicados no ML. `04`: Shopee. `05`: TikTok. `06` a `09`: bancos de fotos. `11`: cadastro por produto. `12`: catálogo e planilha de todas as plataformas. `13`: pendências. `14`: vídeos.
 - Regras de plataforma verificadas: `conhecimento/regras-marketplaces-2026-12-17.md` (fora deste repositório, na pasta do projeto). Mercado Livre e Amazon ainda sem leitura oficial direta.
+
+## Próximo trabalho (definido pelo Rafael em 18/12/2026)
+- **Preencher os dados fiscais de todos os produtos** (nos painéis, começando pelo Mercado Livre, onde 188 anúncios aparecem como "sem dados fiscais") **e atualizar o GitHub** com o que foi preenchido, por produto e por plataforma.
+- Antes de começar: listar os campos fiscais exigidos (NCM, origem, CFOP, CSOSN/CST, unidade etc.), levantar quais já existem na base (fichas B1 a B44, planilhas `Catalogo_Zirvano.xlsx` e `Precificação1.xlsx`) e pedir ao Rafael o que faltar. Não inventar NCM nem tributação: dado fiscal sem fonte vai como pendência.
+- Registrar no GitHub cada produto preenchido (campo, valor, fonte, data) e as pendências.
